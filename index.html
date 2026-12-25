@@ -1,0 +1,3355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Aarav Enterprises — Paper Dona &amp; Plate Online Store | Jitaura, Piro</title>
+  <meta name="description" content="Aarav Enterprises (आरव एंटरप्राइजेज), Jitaura, Piro — Wholesale &amp; Retail Disposable Paper Dona (4&quot;, 6&quot;, 7&quot;, 8&quot;, 13&quot;) and 6&quot; Paper Plates." />
+  <style>
+    :root {
+      --fk-blue: #2874f0;
+      --fk-blue-dark: #1a5fd0;
+      --fk-yellow: #ffe500;
+      --fk-amber: #ff9f00;
+      --fk-orange: #fb641b;
+      --fk-green: #388e3c;
+      --fk-bg: #f1f3f6;
+      --fk-white: #ffffff;
+      --fk-text: #212121;
+      --fk-muted: #878787;
+      --fk-border: #e4e7ec;
+      --fk-footer: #172337;
+      --fk-red: #ff6161;
+      --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.08);
+      --shadow-md: 0 3px 12px 0 rgba(0, 0, 0, 0.12);
+      --radius: 4px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: Roboto, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      background-color: var(--fk-bg);
+      color: var(--fk-text);
+      line-height: 1.45;
+      padding-bottom: 64px;
+    }
+
+    @media (min-width: 768px) {
+      body { padding-bottom: 0; }
+    }
+
+    button, input, select, textarea { font-family: inherit; }
+    button { cursor: pointer; border: none; background: none; }
+    a { text-decoration: none; color: inherit; }
+    img, svg { display: block; }
+
+    .container {
+      max-width: 1248px;
+      margin: 0 auto;
+      padding: 0 10px;
+    }
+
+    /* ===== TOP HEADER (FLIPKART STYLE) ===== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 900;
+      background: var(--fk-blue);
+      color: var(--fk-white);
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.18);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-height: 56px;
+      padding: 8px 0;
+    }
+
+    .brand-logo {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.05;
+      flex-shrink: 0;
+      cursor: pointer;
+    }
+
+    .brand-logo .title {
+      font-size: 19px;
+      font-weight: 700;
+      font-style: italic;
+      letter-spacing: -0.2px;
+      color: #fff;
+      white-space: nowrap;
+    }
+
+    .brand-logo .sub {
+      font-size: 11px;
+      font-style: italic;
+      color: #e8f0fe;
+      display: flex;
+      align-items: center;
+      gap: 3px;
+      margin-top: 2px;
+      white-space: nowrap;
+    }
+
+    .brand-logo .sub .plus {
+      color: var(--fk-yellow);
+      font-weight: 700;
+    }
+
+    .search-wrap {
+      position: relative;
+      flex: 1;
+      max-width: 540px;
+    }
+
+    .search-box {
+      display: flex;
+      align-items: center;
+      background: var(--fk-white);
+      border-radius: 2px;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+      overflow: hidden;
+      height: 36px;
+    }
+
+    .search-box input {
+      flex: 1;
+      border: none;
+      outline: none;
+      padding: 0 12px;
+      font-size: 14px;
+      color: var(--fk-text);
+      min-width: 0;
+    }
+
+    .search-box .search-btn {
+      width: 40px;
+      height: 36px;
+      display: grid;
+      place-items: center;
+      color: var(--fk-blue);
+      flex-shrink: 0;
+    }
+
+    .search-suggestions {
+      position: absolute;
+      top: 100%;
+      left: 0;
+      right: 0;
+      background: var(--fk-white);
+      color: var(--fk-text);
+      border: 1px solid #d5d9df;
+      border-top: none;
+      border-radius: 0 0 4px 4px;
+      box-shadow: var(--shadow-md);
+      z-index: 950;
+      display: none;
+      max-height: 260px;
+      overflow-y: auto;
+    }
+
+    .search-suggestions.open { display: block; }
+
+    .suggestion-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 12px;
+      font-size: 13px;
+      cursor: pointer;
+      border-bottom: 1px solid #f2f2f2;
+    }
+
+    .suggestion-item:hover { background: #f5f8ff; }
+    .suggestion-item .s-price { color: var(--fk-green); font-weight: 600; font-size: 12px; }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-left: auto;
+      flex-shrink: 0;
+    }
+
+    .btn-login {
+      background: var(--fk-white);
+      color: var(--fk-blue);
+      font-weight: 600;
+      font-size: 13px;
+      padding: 6px 16px;
+      border-radius: 2px;
+      white-space: nowrap;
+      transition: background 0.15s;
+    }
+
+    .btn-login:hover { background: #eef3fe; }
+
+    .nav-action {
+      color: var(--fk-white);
+      font-size: 14px;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      padding: 6px 8px;
+      border-radius: 2px;
+      position: relative;
+      white-space: nowrap;
+    }
+
+    .nav-action:hover, .nav-action.active {
+      background: rgba(255, 255, 255, 0.14);
+    }
+
+    .cart-badge {
+      position: absolute;
+      top: 0;
+      left: 14px;
+      background: var(--fk-orange);
+      color: #fff;
+      font-size: 10px;
+      font-weight: 700;
+      min-width: 17px;
+      height: 17px;
+      border-radius: 999px;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 0 4px;
+      border: 1.5px solid var(--fk-blue);
+    }
+
+    .cart-badge.show { display: flex; }
+
+    /* Mobile search row */
+    .mobile-search-bar {
+      display: none;
+      padding: 0 0 8px;
+    }
+
+    @media (max-width: 767px) {
+      .header-inner .search-wrap { display: none; }
+      .header-actions .hide-mobile { display: none; }
+      .mobile-search-bar { display: block; }
+      .brand-logo .title { font-size: 17px; }
+      .btn-login { padding: 5px 11px; font-size: 12px; }
+    }
+
+    /* ===== CATEGORY STRIP ===== */
+    .category-strip {
+      background: var(--fk-white);
+      box-shadow: var(--shadow-sm);
+      border-bottom: 1px solid var(--fk-border);
+      margin-bottom: 10px;
+    }
+
+    .category-list {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      padding: 10px 4px;
+    }
+
+    .category-list::-webkit-scrollbar { display: none; }
+
+    .cat-item {
+      flex: 0 0 auto;
+      min-width: 82px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 5px;
+      padding: 6px 8px;
+      border-radius: 6px;
+      border-bottom: 2.5px solid transparent;
+      transition: all 0.15s;
+      color: var(--fk-text);
+    }
+
+    .cat-item:hover { background: #f4f7fc; color: var(--fk-blue); }
+    .cat-item.active {
+      color: var(--fk-blue);
+      border-bottom-color: var(--fk-blue);
+      background: #f0f5ff;
+    }
+
+    .cat-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: #eef4ff;
+      display: grid;
+      place-items: center;
+      font-size: 20px;
+      border: 1px solid #d7e4fb;
+    }
+
+    .cat-item span {
+      font-size: 12px;
+      font-weight: 600;
+      text-align: center;
+      white-space: nowrap;
+    }
+
+    /* ===== HERO SLIDER ===== */
+    .hero-section { margin-bottom: 12px; }
+
+    .hero-slider {
+      position: relative;
+      overflow: hidden;
+      border-radius: 4px;
+      box-shadow: var(--shadow-sm);
+      background: #1b5fd1;
+    }
+
+    .slides-track {
+      display: flex;
+      transition: transform 0.45s cubic-bezier(0.25, 0.8, 0.25, 1);
+    }
+
+    .slide {
+      min-width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 26px 46px;
+      color: #fff;
+      min-height: 210px;
+    }
+
+    .slide-1 { background: linear-gradient(115deg, #1b55d4 0%, #2874f0 55%, #00a2ff 100%); }
+    .slide-2 { background: linear-gradient(115deg, #1f5c2e 0%, #388e3c 55%, #66bb6a 100%); }
+    .slide-3 { background: linear-gradient(115deg, #bf360c 0%, #fb641b 58%, #ff9f00 100%); }
+
+    .slide-content { max-width: 560px; }
+
+    .slide-pill {
+      display: inline-block;
+      background: var(--fk-yellow);
+      color: #172337;
+      font-size: 11px;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 2px;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      margin-bottom: 10px;
+    }
+
+    .slide h1, .slide h2 {
+      font-size: 28px;
+      font-weight: 800;
+      line-height: 1.18;
+      margin-bottom: 8px;
+    }
+
+    .slide p {
+      font-size: 14px;
+      color: rgba(255, 255, 255, 0.94);
+      margin-bottom: 14px;
+    }
+
+    .slide-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--fk-white);
+      color: #172337;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 9px 18px;
+      border-radius: 2px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.16);
+    }
+
+    .slide-visual {
+      flex-shrink: 0;
+      width: 170px;
+      height: 150px;
+      display: grid;
+      place-items: center;
+      background: rgba(255, 255, 255, 0.14);
+      border-radius: 16px;
+      backdrop-filter: blur(2px);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+    }
+
+    .slider-arrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 34px;
+      height: 64px;
+      background: rgba(255, 255, 255, 0.92);
+      color: #333;
+      display: grid;
+      place-items: center;
+      font-size: 22px;
+      font-weight: 700;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.18);
+      z-index: 2;
+    }
+
+    .slider-arrow.prev { left: 0; border-radius: 0 4px 4px 0; }
+    .slider-arrow.next { right: 0; border-radius: 4px 0 0 4px; }
+
+    .slider-dots {
+      position: absolute;
+      bottom: 8px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      gap: 6px;
+      z-index: 2;
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.45);
+      transition: all 0.2s;
+    }
+
+    .dot.active {
+      width: 22px;
+      border-radius: 99px;
+      background: #fff;
+    }
+
+    @media (max-width: 767px) {
+      .slide { padding: 18px 20px 28px; min-height: 170px; }
+      .slide h1, .slide h2 { font-size: 19px; }
+      .slide p { font-size: 12.5px; margin-bottom: 10px; }
+      .slide-visual { display: none; }
+      .slider-arrow { display: none; }
+    }
+
+    /* ===== PANEL / SECTION WRAPPER ===== */
+    .panel {
+      background: var(--fk-white);
+      border-radius: 2px;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 12px;
+      overflow: hidden;
+    }
+
+    .panel-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding: 14px 16px;
+      border-bottom: 1px solid var(--fk-border);
+    }
+
+    .panel-title-group {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .panel-title {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--fk-text);
+    }
+
+    .deal-timer {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: #fff3e0;
+      color: #c2410c;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid #ffd8a8;
+    }
+
+    .sample-tag {
+      font-size: 11px;
+      color: var(--fk-muted);
+      background: #f5f5f5;
+      padding: 3px 8px;
+      border-radius: 3px;
+    }
+
+    .sort-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .sort-controls select {
+      border: 1px solid #d0d5dd;
+      border-radius: 2px;
+      padding: 6px 10px;
+      font-size: 13px;
+      background: #fff;
+      color: var(--fk-text);
+      outline: none;
+    }
+
+    .bulk-toggle {
+      display: inline-flex;
+      border: 1px solid #d0d5dd;
+      border-radius: 2px;
+      overflow: hidden;
+      font-size: 12px;
+    }
+
+    .bulk-toggle button {
+      padding: 6px 10px;
+      font-weight: 600;
+      color: #555;
+      background: #fff;
+    }
+
+    .bulk-toggle button.active {
+      background: var(--fk-blue);
+      color: #fff;
+    }
+
+    /* ===== PRODUCT GRID ===== */
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1px;
+      background: var(--fk-border);
+    }
+
+    @media (min-width: 720px) {
+      .product-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+
+    @media (min-width: 1080px) {
+      .product-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; padding: 14px; background: #fff; }
+    }
+
+    .product-card {
+      background: var(--fk-white);
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      transition: box-shadow 0.2s, transform 0.2s;
+    }
+
+    @media (min-width: 1080px) {
+      .product-card {
+        border: 1px solid #eceff4;
+        border-radius: 4px;
+      }
+      .product-card:hover {
+        box-shadow: 0 4px 16px rgba(0, 0, 0, 0.11);
+        transform: translateY(-2px);
+      }
+    }
+
+    .card-badge {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: #e8f5e9;
+      color: var(--fk-green);
+      font-size: 10px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 2px;
+      z-index: 2;
+      text-transform: uppercase;
+    }
+
+    .wishlist-btn {
+      position: absolute;
+      top: 8px;
+      right: 8px;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.92);
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12);
+      display: grid;
+      place-items: center;
+      font-size: 15px;
+      color: #bdbdbd;
+      z-index: 2;
+      transition: transform 0.15s;
+    }
+
+    .wishlist-btn:active { transform: scale(1.2); }
+    .wishlist-btn.saved { color: var(--fk-red); }
+
+    .product-thumb {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      background: radial-gradient(circle at center, #ffffff 0%, #f4f7fb 100%);
+      border-radius: 4px;
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      margin-bottom: 10px;
+      padding: 8px;
+      overflow: hidden;
+    }
+
+    .product-thumb svg {
+      width: 100%;
+      height: 100%;
+      max-height: 145px;
+      transition: transform 0.25s;
+    }
+
+    .product-card:hover .product-thumb svg { transform: scale(1.04); }
+
+    .product-title {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--fk-text);
+      margin-bottom: 3px;
+      cursor: pointer;
+      line-height: 1.3;
+    }
+
+    .product-title:hover { color: var(--fk-blue); }
+
+    .product-sub {
+      font-size: 11.5px;
+      color: var(--fk-muted);
+      margin-bottom: 6px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .rating-row {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 6px;
+      flex-wrap: wrap;
+    }
+
+    .rating-pill {
+      background: var(--fk-green);
+      color: #fff;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 1.5px 6px;
+      border-radius: 3px;
+      display: inline-flex;
+      align-items: center;
+      gap: 2px;
+    }
+
+    .rating-count { font-size: 11.5px; color: var(--fk-muted); }
+
+    .assured-chip {
+      font-size: 10px;
+      font-weight: 700;
+      font-style: italic;
+      color: var(--fk-blue);
+      background: #eaf1ff;
+      padding: 1px 5px;
+      border-radius: 2px;
+    }
+
+    .price-row {
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-bottom: 4px;
+    }
+
+    .price-now { font-size: 17px; font-weight: 700; color: var(--fk-text); }
+    .price-mrp { font-size: 12.5px; color: var(--fk-muted); text-decoration: line-through; }
+    .price-off { font-size: 12px; color: var(--fk-green); font-weight: 700; }
+
+    .pack-hint {
+      font-size: 11px;
+      color: #388e3c;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    .card-actions {
+      margin-top: auto;
+      display: flex;
+      gap: 6px;
+    }
+
+    .btn-add {
+      flex: 1;
+      background: var(--fk-amber);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 8px 6px;
+      border-radius: 2px;
+      text-transform: uppercase;
+      letter-spacing: 0.2px;
+    }
+
+    .btn-buy {
+      flex: 1;
+      background: var(--fk-orange);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 8px 6px;
+      border-radius: 2px;
+      text-transform: uppercase;
+      letter-spacing: 0.2px;
+    }
+
+    .btn-add:hover { filter: brightness(0.95); }
+    .btn-buy:hover { filter: brightness(0.95); }
+
+    .inline-stepper {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border: 1.5px solid var(--fk-blue);
+      border-radius: 2px;
+      overflow: hidden;
+      height: 33px;
+    }
+
+    .inline-stepper button {
+      width: 30px;
+      height: 100%;
+      background: #eef4ff;
+      color: var(--fk-blue);
+      font-size: 16px;
+      font-weight: 700;
+    }
+
+    .inline-stepper span {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--fk-text);
+    }
+
+    /* ===== TRUST BAR ===== */
+    .trust-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      padding: 14px 16px;
+    }
+
+    @media (min-width: 768px) {
+      .trust-grid { grid-template-columns: repeat(4, 1fr); }
+    }
+
+    .trust-card {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px;
+      background: #f8fafc;
+      border: 1px solid #edf0f5;
+      border-radius: 4px;
+    }
+
+    .trust-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: #e8f0fe;
+      color: var(--fk-blue);
+      display: grid;
+      place-items: center;
+      font-size: 18px;
+      flex-shrink: 0;
+    }
+
+    .trust-card h4 { font-size: 13px; font-weight: 700; }
+    .trust-card p { font-size: 11.5px; color: var(--fk-muted); }
+
+    /* ===== ABOUT PAGE (#about) ===== */
+    .about-hero {
+      background: linear-gradient(120deg, #172337 0%, #2874f0 100%);
+      color: #fff;
+      padding: 26px 20px;
+      border-radius: 4px;
+      margin-bottom: 12px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .about-hero h1 { font-size: 24px; margin-bottom: 6px; }
+    .about-hero p { font-size: 14px; color: rgba(255, 255, 255, 0.92); max-width: 760px; }
+
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(1, 1fr);
+      gap: 12px;
+      padding: 16px;
+    }
+
+    @media (min-width: 560px) {
+      .team-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (min-width: 960px) {
+      .team-grid { grid-template-columns: repeat(4, 1fr); }
+    }
+
+    .team-card {
+      border: 1px solid var(--fk-border);
+      border-radius: 6px;
+      padding: 18px 14px;
+      text-align: center;
+      background: #fafcff;
+    }
+
+    .avatar {
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      margin: 0 auto 10px;
+      display: grid;
+      place-items: center;
+      font-size: 20px;
+      font-weight: 800;
+      color: #fff;
+      background: var(--fk-blue);
+    }
+
+    .team-card .role-tag {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--fk-blue);
+      background: #e8f0fe;
+      padding: 2px 10px;
+      border-radius: 99px;
+      margin-bottom: 6px;
+      text-transform: uppercase;
+    }
+
+    .team-card h3 { font-size: 15px; margin-bottom: 3px; }
+    .team-card p { font-size: 12px; color: var(--fk-muted); }
+
+    .location-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+      padding: 16px;
+    }
+
+    @media (min-width: 768px) {
+      .location-grid { grid-template-columns: 1.2fr 1fr; }
+    }
+
+    .address-box {
+      background: #f8fafd;
+      border: 1px solid #dbe6fb;
+      border-radius: 6px;
+      padding: 16px;
+    }
+
+    .address-box h3 { font-size: 16px; margin-bottom: 8px; color: var(--fk-blue); }
+    .address-box p { font-size: 14px; margin-bottom: 12px; }
+
+    .btn-row { display: flex; flex-wrap: wrap; gap: 8px; }
+
+    .btn-outline, .btn-primary-solid, .btn-green-solid, .btn-orange-solid {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 9px 14px;
+      border-radius: 3px;
+    }
+
+    .btn-primary-solid { background: var(--fk-blue); color: #fff; }
+    .btn-green-solid { background: var(--fk-green); color: #fff; }
+    .btn-orange-solid { background: var(--fk-orange); color: #fff; }
+    .btn-outline { border: 1.5px solid var(--fk-blue); color: var(--fk-blue); background: #fff; }
+
+    .btn-primary-solid:hover,
+    .btn-green-solid:hover,
+    .btn-orange-solid:hover { filter: brightness(0.95); }
+    .btn-outline:hover { background: #f0f5ff; }
+
+    .gps-result {
+      margin-top: 12px;
+      font-size: 13px;
+      padding: 10px 12px;
+      border-radius: 4px;
+      background: #e8f5e9;
+      color: #1b5e20;
+      display: none;
+    }
+
+    .gps-result.error { background: #ffebee; color: #b71c1c; }
+
+    /* ===== EMPTY STATE ===== */
+    .empty-state {
+      text-align: center;
+      padding: 40px 16px;
+      color: var(--fk-muted);
+      grid-column: 1 / -1;
+    }
+
+    .empty-state h3 { color: var(--fk-text); margin: 8px 0 4px; font-size: 17px; }
+
+    /* ===== FOOTER ===== */
+    .site-footer {
+      background: var(--fk-footer);
+      color: #d6dde8;
+      margin-top: 20px;
+      padding: 26px 0 18px;
+      font-size: 12.5px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid #2b3b54;
+    }
+
+    @media (min-width: 768px) {
+      .footer-grid { grid-template-columns: repeat(4, 1fr); }
+    }
+
+    .footer-col h4 {
+      color: #8b9bb4;
+      font-size: 11.5px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+      letter-spacing: 0.4px;
+    }
+
+    .footer-col a, .footer-col p {
+      display: block;
+      color: #eef2f7;
+      margin-bottom: 6px;
+      font-size: 12.5px;
+      cursor: pointer;
+    }
+
+    .footer-col a:hover { text-decoration: underline; }
+
+    .footer-bottom {
+      padding-top: 14px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 12px;
+      color: #b7c3d6;
+    }
+
+    /* ===== CART DRAWER ===== */
+    .overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.5);
+      z-index: 1000;
+      display: none;
+    }
+
+    .overlay.open { display: block; }
+
+    .drawer {
+      position: fixed;
+      top: 0;
+      right: 0;
+      width: min(420px, 100vw);
+      height: 100dvh;
+      background: var(--fk-bg);
+      z-index: 1050;
+      transform: translateX(100%);
+      transition: transform 0.28s ease;
+      display: flex;
+      flex-direction: column;
+      box-shadow: -4px 0 18px rgba(0, 0, 0, 0.25);
+    }
+
+    .drawer.open { transform: translateX(0); }
+
+    .drawer-header {
+      background: var(--fk-blue);
+      color: #fff;
+      padding: 14px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .drawer-header h3 { font-size: 16px; }
+    .close-btn { color: inherit; font-size: 24px; line-height: 1; padding: 0 4px; }
+
+    .drawer-body {
+      flex: 1;
+      overflow-y: auto;
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .cart-item {
+      background: #fff;
+      border-radius: 3px;
+      padding: 10px;
+      display: flex;
+      gap: 10px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .cart-thumb {
+      width: 68px;
+      height: 60px;
+      background: #f5f7fb;
+      border-radius: 4px;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .cart-info { flex: 1; min-width: 0; }
+    .cart-info h4 { font-size: 13.5px; margin-bottom: 2px; }
+    .cart-info .tier-meta { font-size: 11px; color: var(--fk-muted); margin-bottom: 4px; }
+    .cart-info .c-price { font-size: 14px; font-weight: 700; }
+    .cart-info .c-mrp { font-size: 11.5px; color: var(--fk-muted); text-decoration: line-through; margin-left: 5px; }
+
+    .cart-qty-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: 8px;
+    }
+
+    .qty-ctrl {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .qty-ctrl button {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      border: 1px solid #c2c2c2;
+      background: #fff;
+      font-weight: 700;
+      font-size: 15px;
+    }
+
+    .remove-link { color: #d32f2f; font-size: 12px; font-weight: 600; }
+
+    .box-card {
+      background: #fff;
+      border-radius: 3px;
+      padding: 12px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .box-card h4 {
+      font-size: 12.5px;
+      text-transform: uppercase;
+      color: var(--fk-muted);
+      border-bottom: 1px solid var(--fk-border);
+      padding-bottom: 8px;
+      margin-bottom: 10px;
+    }
+
+    .summary-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      margin-bottom: 8px;
+    }
+
+    .summary-row.total {
+      border-top: 1px dashed #c8c8c8;
+      padding-top: 10px;
+      margin-top: 8px;
+      font-size: 16px;
+      font-weight: 700;
+    }
+
+    .save-banner {
+      color: var(--fk-green);
+      font-size: 12.5px;
+      font-weight: 700;
+      border-top: 1px solid var(--fk-border);
+      padding-top: 8px;
+      margin-top: 4px;
+    }
+
+    .form-field { margin-bottom: 9px; }
+    .form-field label { display: block; font-size: 12px; font-weight: 600; margin-bottom: 3px; color: #444; }
+    .form-field input, .form-field textarea, .form-field select {
+      width: 100%;
+      border: 1px solid #cfd4dc;
+      border-radius: 3px;
+      padding: 8px 10px;
+      font-size: 13px;
+      outline: none;
+    }
+
+    .form-field input:focus, .form-field textarea:focus { border-color: var(--fk-blue); }
+
+    .drawer-footer {
+      background: #fff;
+      border-top: 1px solid var(--fk-border);
+      padding: 10px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.08);
+    }
+
+    .btn-place-order {
+      flex: 1;
+      background: var(--fk-orange);
+      color: #fff;
+      font-size: 14px;
+      font-weight: 700;
+      padding: 12px 16px;
+      border-radius: 2px;
+      text-transform: uppercase;
+    }
+
+    /* ===== GENERIC MODAL ===== */
+    .modal-wrap {
+      position: fixed;
+      inset: 0;
+      z-index: 1100;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 12px;
+    }
+
+    .modal-wrap.open { display: flex; }
+
+    .modal-card {
+      background: #fff;
+      width: min(680px, 100%);
+      max-height: 92dvh;
+      overflow-y: auto;
+      border-radius: 6px;
+      box-shadow: 0 12px 36px rgba(0, 0, 0, 0.28);
+      position: relative;
+      z-index: 1110;
+    }
+
+    .modal-header {
+      padding: 14px 16px;
+      background: var(--fk-blue);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      top: 0;
+      z-index: 2;
+    }
+
+    .modal-body { padding: 16px; }
+
+    .detail-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    @media (min-width: 600px) {
+      .detail-grid { grid-template-columns: 1fr 1.25fr; }
+    }
+
+    .detail-img-box {
+      background: #f5f8fc;
+      border-radius: 6px;
+      padding: 16px;
+      display: grid;
+      place-items: center;
+      min-height: 200px;
+    }
+
+    .tier-options {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+      margin: 10px 0 14px;
+    }
+
+    .tier-btn {
+      border: 1.5px solid #d0d5dd;
+      border-radius: 4px;
+      padding: 8px 5px;
+      text-align: center;
+      font-size: 11.5px;
+      background: #fff;
+    }
+
+    .tier-btn strong { display: block; font-size: 12.5px; }
+    .tier-btn.active {
+      border-color: var(--fk-blue);
+      background: #eef4ff;
+      color: var(--fk-blue);
+    }
+
+    .order-card {
+      border: 1px solid var(--fk-border);
+      border-radius: 5px;
+      padding: 12px;
+      margin-bottom: 10px;
+      background: #fafcff;
+    }
+
+    /* ===== SHARE LINK MODAL ===== */
+    .share-status {
+      padding: 10px 12px;
+      border-radius: 5px;
+      font-size: 12.5px;
+      margin-bottom: 12px;
+      border: 1px solid transparent;
+      line-height: 1.4;
+    }
+
+    .share-status.public {
+      background: #e8f5e9;
+      color: #1b5e20;
+      border-color: #a5d6a7;
+    }
+
+    .share-status.warn {
+      background: #fff8e1;
+      color: #7c4a03;
+      border-color: #ffe082;
+    }
+
+    .share-status.lan {
+      background: #e3f2fd;
+      color: #0d47a1;
+      border-color: #90caf9;
+    }
+
+    .share-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 12px;
+    }
+
+    .share-tab {
+      border: 1.5px solid #d0d5dd;
+      border-radius: 99px;
+      padding: 6px 12px;
+      font-size: 12px;
+      font-weight: 600;
+      color: #444;
+      background: #fff;
+    }
+
+    .share-tab.active {
+      border-color: var(--fk-blue);
+      background: #eef4ff;
+      color: var(--fk-blue);
+    }
+
+    .share-tab:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    .inline-input-group {
+      display: flex;
+      gap: 6px;
+    }
+
+    .inline-input-group input {
+      flex: 1;
+      min-width: 0;
+      border: 1px solid #cfd4dc;
+      border-radius: 3px;
+      padding: 9px 10px;
+      font-size: 13px;
+      outline: none;
+    }
+
+    .inline-input-group input:focus { border-color: var(--fk-blue); }
+
+    .share-url-preview {
+      background: #f5f8fc;
+      border: 1px solid #d6e0f0;
+      border-radius: 4px;
+      padding: 10px;
+      margin-bottom: 12px;
+    }
+
+    .share-url-preview label {
+      display: block;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--fk-muted);
+      margin-bottom: 5px;
+    }
+
+    .qr-section {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding: 14px;
+      background: #fafcff;
+      border: 1px dashed #c7d4ea;
+      border-radius: 6px;
+      margin-top: 12px;
+    }
+
+    .qr-section img {
+      width: 170px;
+      height: 170px;
+      border-radius: 6px;
+      border: 1px solid #e4e7ec;
+      background: #fff;
+      padding: 6px;
+      margin-bottom: 8px;
+    }
+
+    .share-guide {
+      margin-top: 12px;
+      border: 1px solid var(--fk-border);
+      border-radius: 5px;
+      background: #fffdf7;
+    }
+
+    .share-guide summary {
+      cursor: pointer;
+      padding: 10px 12px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #8a4b00;
+      list-style: none;
+    }
+
+    .share-guide ol {
+      padding: 0 14px 12px 28px;
+      font-size: 12px;
+      color: #444;
+      line-height: 1.55;
+    }
+
+    /* ===== MOBILE BOTTOM NAV ===== */
+    .bottom-nav {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 58px;
+      background: #fff;
+      border-top: 1px solid #e0e0e0;
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      z-index: 880;
+      box-shadow: 0 -1px 6px rgba(0, 0, 0, 0.06);
+    }
+
+    @media (min-width: 768px) {
+      .bottom-nav { display: none; }
+    }
+
+    .bnav-btn {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2px;
+      font-size: 11px;
+      font-weight: 600;
+      color: #666;
+      position: relative;
+      padding: 4px 12px;
+    }
+
+    .bnav-btn.active { color: var(--fk-blue); }
+    .bnav-btn .ico { font-size: 18px; line-height: 1.1; }
+    .bnav-badge {
+      position: absolute;
+      top: 0;
+      right: 6px;
+      background: var(--fk-orange);
+      color: #fff;
+      font-size: 9px;
+      font-weight: 700;
+      min-width: 15px;
+      height: 15px;
+      border-radius: 99px;
+      display: none;
+      align-items: center;
+      justify-content: center;
+    }
+    .bnav-badge.show { display: flex; }
+
+    /* ===== TOAST ===== */
+    .toast {
+      position: fixed;
+      bottom: 72px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: #212121;
+      color: #fff;
+      padding: 10px 18px;
+      border-radius: 4px;
+      font-size: 13px;
+      font-weight: 500;
+      z-index: 1300;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.25s;
+      max-width: 92vw;
+      text-align: center;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+    }
+
+    @media (min-width: 768px) {
+      .toast { bottom: 26px; }
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    .hidden { display: none !important; }
+
+    /* Print Bill Support */
+    @media print {
+      body * { visibility: hidden; }
+      #printableBill, #printableBill * { visibility: visible; }
+      #printableBill {
+        position: fixed;
+        inset: 0;
+        background: #fff;
+        padding: 20px;
+      }
+      .no-print { display: none !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <div class="brand-logo" onclick="navigate('home')">
+          <span class="title">Aarav Enterprises</span>
+          <span class="sub">आरव एंटरप्राइजेज <span class="plus">Plus ✦</span></span>
+        </div>
+
+        <div class="search-wrap">
+          <div class="search-box">
+            <input type="text" id="searchInputDesktop" placeholder="Search for 4&quot;, 7&quot;, 13&quot; Dona, 6&quot; Plate..." autocomplete="off" />
+            <button class="search-btn" onclick="triggerSearch('searchInputDesktop')" aria-label="Search">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <circle cx="11" cy="11" r="7"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+            </button>
+          </div>
+          <div class="search-suggestions" id="suggestionsDesktop"></div>
+        </div>
+
+        <div class="header-actions">
+          <button class="btn-login" id="loginBtn" onclick="openAccountModal()">Login</button>
+          <button class="nav-action hide-mobile" id="navHomeBtn" onclick="navigate('home')">Home</button>
+          <button class="nav-action hide-mobile" id="navAboutBtn" onclick="navigate('about')">About Us</button>
+          <button class="nav-action" onclick="openShareModal()" aria-label="Share Link to Open on Other Device" title="Share Link">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <circle cx="18" cy="5" r="3"></circle>
+              <circle cx="6" cy="12" r="3"></circle>
+              <circle cx="18" cy="19" r="3"></circle>
+              <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+              <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+            </svg>
+            <span class="hide-mobile">Share</span>
+          </button>
+          <button class="nav-action" onclick="openCartDrawer()" aria-label="Open Cart">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <circle cx="9" cy="21" r="1"></circle>
+              <circle cx="20" cy="21" r="1"></circle>
+              <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+            </svg>
+            <span class="hide-mobile">Cart</span>
+            <span class="cart-badge" id="cartBadgeHeader">0</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Search Bar -->
+      <div class="mobile-search-bar">
+        <div class="search-wrap" style="max-width:none;">
+          <div class="search-box">
+            <input type="text" id="searchInputMobile" placeholder="Search Paper Dona, 6&quot; Plate, Bulk Packs..." autocomplete="off" />
+            <button class="search-btn" onclick="triggerSearch('searchInputMobile')" aria-label="Search">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <circle cx="11" cy="11" r="7"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+            </button>
+          </div>
+          <div class="search-suggestions" id="suggestionsMobile"></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== HOME VIEW ===== -->
+  <main id="homeView">
+    <!-- Category Strip -->
+    <div class="category-strip">
+      <div class="container">
+        <div class="category-list" id="categoryStrip">
+          <button class="cat-item active" data-cat="all" onclick="selectCategory('all')">
+            <div class="cat-icon">🏪</div>
+            <span>All Items</span>
+          </button>
+          <button class="cat-item" data-cat="small" onclick="selectCategory('small')">
+            <div class="cat-icon">🥣</div>
+            <span>4"–6" Dona</span>
+          </button>
+          <button class="cat-item" data-cat="standard" onclick="selectCategory('standard')">
+            <div class="cat-icon">🍲</div>
+            <span>7"–8" Dona</span>
+          </button>
+          <button class="cat-item" data-cat="jumbo" onclick="selectCategory('jumbo')">
+            <div class="cat-icon">🍱</div>
+            <span>13" Dona</span>
+          </button>
+          <button class="cat-item" data-cat="plate" onclick="selectCategory('plate')">
+            <div class="cat-icon">🍽️</div>
+            <span>6" Plate</span>
+          </button>
+          <button class="cat-item" data-cat="wishlist" onclick="selectCategory('wishlist')">
+            <div class="cat-icon">❤️</div>
+            <span>Saved</span>
+          </button>
+          <button class="cat-item" onclick="navigate('about')">
+            <div class="cat-icon">📍</div>
+            <span>Shop Location</span>
+          </button>
+          <button class="cat-item" onclick="openShareModal('home')">
+            <div class="cat-icon">🔗</div>
+            <span>Share Link</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <!-- Hero Carousel -->
+      <section class="hero-section">
+        <div class="hero-slider" id="heroSlider">
+          <div class="slides-track" id="slidesTrack">
+            <div class="slide slide-1">
+              <div class="slide-content">
+                <span class="slide-pill">Factory Direct • Jitaura</span>
+                <h1>Aarav Enterprises — Best Deals on Paper Dona &amp; Plates</h1>
+                <p>4", 6", 7", 8", 13" Dona aur 6" Plate sidhe D. D. Complex, Jitaura se retail aur wholesale rate par.</p>
+                <button class="slide-cta" onclick="scrollToProducts()">Shop Now →</button>
+              </div>
+              <div class="slide-visual" aria-hidden="true">
+                <svg width="120" height="100" viewBox="0 0 120 100">
+                  <ellipse cx="60" cy="68" rx="48" ry="18" fill="#d4a373"/>
+                  <path d="M12 68 Q22 92 60 92 Q98 92 108 68 Z" fill="#b07d4f"/>
+                  <ellipse cx="60" cy="54" rx="44" ry="16" fill="#f3e5ab"/>
+                  <path d="M16 54 Q26 74 60 74 Q94 74 104 54 Z" fill="#d4b483"/>
+                  <ellipse cx="60" cy="40" rx="38" ry="13" fill="#fff"/>
+                  <ellipse cx="60" cy="40" rx="28" ry="8" fill="#e8eef7"/>
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide slide-2">
+              <div class="slide-content">
+                <span class="slide-pill">Eco-Friendly • Food-Grade</span>
+                <h2>Shaadi, Puja &amp; Party Bulk Orders Welcome</h2>
+                <p>10 Pack bundle par 10% extra aur 20 Pack bulk order par 15% extra chhoot — turant bill &amp; local pickup.</p>
+                <button class="slide-cta" onclick="setPackMode('event'); scrollToProducts();">Explore Bulk Rates →</button>
+              </div>
+              <div class="slide-visual" aria-hidden="true">
+                <svg width="120" height="100" viewBox="0 0 120 100">
+                  <circle cx="60" cy="52" r="40" fill="#a5d6a7"/>
+                  <circle cx="60" cy="52" r="32" fill="#e8f5e9"/>
+                  <circle cx="60" cy="52" r="22" fill="#fff"/>
+                  <text x="60" y="57" text-anchor="middle" font-size="14" font-weight="800" fill="#2e7d32">15% OFF</text>
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide slide-3">
+              <div class="slide-content">
+                <span class="slide-pill">Aarav Mahila Gram Udhyog</span>
+                <h2>Strong, Leak-Proof Silver &amp; Paper Disposable Ware</h2>
+                <p>Chaat stall, catering, bhoj aur roz ke vyapar ke liye mazboot quality — seedhe Piro, Bhojpur mein uplabdh.</p>
+                <button class="slide-cta" onclick="navigate('about')">Visit Shop Info →</button>
+              </div>
+              <div class="slide-visual" aria-hidden="true">
+                <svg width="120" height="100" viewBox="0 0 120 100">
+                  <rect x="20" y="24" width="80" height="54" rx="10" fill="#fff3e0"/>
+                  <text x="60" y="48" text-anchor="middle" font-size="13" font-weight="800" fill="#e65100">BULK</text>
+                  <text x="60" y="65" text-anchor="middle" font-size="11" font-weight="700" fill="#bf360c">JITAURA</text>
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <button class="slider-arrow prev" onclick="moveSlide(-1)" aria-label="Previous slide">‹</button>
+          <button class="slider-arrow next" onclick="moveSlide(1)" aria-label="Next slide">›</button>
+          <div class="slider-dots" id="sliderDots"></div>
+        </div>
+      </section>
+
+      <!-- Products Panel -->
+      <section class="panel" id="productsSection">
+        <div class="panel-header">
+          <div class="panel-title-group">
+            <h2 class="panel-title" id="sectionHeading">Deals of the Day — Dona &amp; Paper Plates</h2>
+            <span class="deal-timer">⏱ <span id="countdownText">12:00:00</span> Left</span>
+            <span class="sample-tag">Demo rates • editable in code</span>
+          </div>
+
+          <div class="sort-controls">
+            <div class="bulk-toggle" title="Switch displayed pricing tier">
+              <button id="tierSingleBtn" class="active" onclick="setPackMode('single')">1 Pack</button>
+              <button id="tierWholesaleBtn" onclick="setPackMode('wholesale')">10 Packs (-10%)</button>
+              <button id="tierEventBtn" onclick="setPackMode('event')">20 Packs (-15%)</button>
+            </div>
+            <select id="sortSelect" onchange="renderProducts()">
+              <option value="popular">Sort: Popular</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="discount">Highest Discount</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+      </section>
+
+      <!-- Trust Highlights -->
+      <section class="panel">
+        <div class="trust-grid">
+          <div class="trust-card">
+            <div class="trust-icon">🏭</div>
+            <div>
+              <h4>Direct Shop Rates</h4>
+              <p>Sahi wholesale &amp; retail bhav</p>
+            </div>
+          </div>
+          <div class="trust-card">
+            <div class="trust-icon">🌿</div>
+            <div>
+              <h4>Hygienic Paper</h4>
+              <p>Leak-proof &amp; sturdy finish</p>
+            </div>
+          </div>
+          <div class="trust-card">
+            <div class="trust-icon">🎉</div>
+            <div>
+              <h4>Bulk Ready</h4>
+              <p>Shaadi, bhoj &amp; catering stock</p>
+            </div>
+          </div>
+          <div class="trust-card">
+            <div class="trust-icon">🚚</div>
+            <div>
+              <h4>Local Pickup / Delivery</h4>
+              <p>Jitaura, Piro &amp; aas-paas</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- ===== ABOUT US VIEW (#about) ===== -->
+  <main id="aboutView" class="hidden">
+    <div class="container" style="margin-top:12px;">
+      <section class="about-hero">
+        <span class="slide-pill" style="margin-bottom:8px;">Trusted Local Enterprise</span>
+        <h1>About Aarav Enterprises (आरव एंटरप्राइजेज)</h1>
+        <p>Aarav Enterprises — Aarav Mahila Gram Udhyog ke saath — Jitaura, Piro (Bhojpur, Bihar) mein high-quality disposable paper dona (4", 6", 7", 8", 13") aur 6" paper plates ka vishwasniya retail aur wholesale kendra hai. Hum dukandaron, halwaiyon, catering aur parivar ke har aayojan ke liye sahi daam aur pakki quality dete hain.</p>
+      </section>
+
+      <section class="panel">
+        <div class="panel-header">
+          <h2 class="panel-title">Our Leadership Team</h2>
+        </div>
+        <div class="team-grid">
+          <div class="team-card">
+            <div class="avatar" style="background:#1e3a8a;">AK</div>
+            <span class="role-tag">CEO</span>
+            <h3>Ajay Kumar</h3>
+            <p>S/o Viswanath Singh</p>
+          </div>
+          <div class="team-card">
+            <div class="avatar" style="background:#be185d;">ND</div>
+            <span class="role-tag">Director</span>
+            <h3>Nibha Devi</h3>
+            <p>Operations &amp; Quality</p>
+          </div>
+          <div class="team-card">
+            <div class="avatar" style="background:#2874f0;">MS</div>
+            <span class="role-tag">Manager</span>
+            <h3>Mihir Jai Vishwanath Singh</h3>
+            <p>Store &amp; Digital Management</p>
+          </div>
+          <div class="team-card">
+            <div class="avatar" style="background:#2e7d32;">BY</div>
+            <span class="role-tag">Financier</span>
+            <h3>Bharvi Yadav</h3>
+            <p>Finance &amp; Wholesale Support</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-header">
+          <h2 class="panel-title">Shop Address, GPS Distance &amp; Share</h2>
+        </div>
+        <div class="location-grid">
+          <div class="address-box">
+            <h3>📍 Aarav Enterprises — Main Store</h3>
+            <p id="fullAddressText">
+              D. D. Complex, Raktu Tola More,<br />
+              In front of Indian Petrol Pump,<br />
+              Jitaura, Piro, Bhojpur, Bihar – 802159
+            </p>
+            <div class="btn-row">
+              <a class="btn-primary-solid" id="mapsLinkBtn" target="_blank" rel="noopener noreferrer">Open Google Maps</a>
+              <button class="btn-green-solid" onclick="checkGpsDistance()">Check GPS Distance</button>
+              <button class="btn-outline" onclick="copyShopAddress()">Copy Address</button>
+              <button class="btn-orange-solid" onclick="openShareModal('about')">Share Link / QR</button>
+            </div>
+            <div class="gps-result" id="gpsResult"></div>
+          </div>
+
+          <div class="address-box" style="background:#fffdf5; border-color:#f6e2a5;">
+            <h3 style="color:#b45309;">🕒 Quick Store Details</h3>
+            <p><strong>Available Sizes:</strong> 4" Dona, 6" Dona, 7" Dona, 8" Dona, 13" Dona &amp; 6" Plate</p>
+            <p><strong>Order Modes:</strong> Retail Packs, Wholesale Bundles (10x), Event Bulk (20x)</p>
+            <p style="margin-bottom:0;"><strong>Landmark:</strong> Indian Petrol Pump ke bilkul saamne, Raktu Tola More, Jitaura.</p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>Aarav Enterprises</h4>
+          <a onclick="navigate('home')">Home &amp; Products</a>
+          <a onclick="navigate('about')">About Us &amp; Team</a>
+          <a onclick="openAccountModal()">My Account &amp; Orders</a>
+          <a onclick="openShareModal()">Share Link (Other Device)</a>
+        </div>
+        <div class="footer-col">
+          <h4>Product Range</h4>
+          <a onclick="navigate('home'); selectCategory('small')">4" &amp; 6" Paper Dona</a>
+          <a onclick="navigate('home'); selectCategory('standard')">7" &amp; 8" Paper Dona</a>
+          <a onclick="navigate('home'); selectCategory('jumbo')">13" Jumbo Dona</a>
+          <a onclick="navigate('home'); selectCategory('plate')">6" Paper Plate</a>
+        </div>
+        <div class="footer-col">
+          <h4>Customer Help</h4>
+          <a onclick="openCartDrawer()">View Cart &amp; Checkout</a>
+          <a onclick="navigate('about')">GPS Location &amp; Maps</a>
+          <a onclick="downloadHtmlCopy()">Download Offline HTML</a>
+          <p>Pickup &amp; Local Delivery</p>
+        </div>
+        <div class="footer-col">
+          <h4>Registered Address</h4>
+          <p>D. D. Complex, Raktu Tola More, In front of Indian Petrol Pump, Jitaura, Piro, Bhojpur, Bihar – 802159</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Aarav Enterprises (आरव एंटरप्राइजेज). All rights reserved.</span>
+        <span>Flipkart-Inspired Storefront • Single-File HTML</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== MOBILE BOTTOM NAV ===== -->
+  <nav class="bottom-nav" aria-label="Mobile Navigation">
+    <button class="bnav-btn active" id="bnavHome" onclick="navigate('home')">
+      <span class="ico">🏠</span><span>Home</span>
+    </button>
+    <button class="bnav-btn" id="bnavCats" onclick="navigate('home'); scrollToProducts()">
+      <span class="ico">📦</span><span>Products</span>
+    </button>
+    <button class="bnav-btn" id="bnavAbout" onclick="navigate('about')">
+      <span class="ico">ℹ️</span><span>About</span>
+    </button>
+    <button class="bnav-btn" id="bnavAccount" onclick="openAccountModal()">
+      <span class="ico">👤</span><span>Orders</span>
+    </button>
+    <button class="bnav-btn" id="bnavCart" onclick="openCartDrawer()">
+      <span class="ico">🛒</span><span>Cart</span>
+      <span class="bnav-badge" id="cartBadgeBottom">0</span>
+    </button>
+  </nav>
+
+  <!-- ===== OVERLAY ===== -->
+  <div class="overlay" id="overlay" onclick="closeAllOverlays()"></div>
+
+  <!-- ===== CART DRAWER ===== -->
+  <aside class="drawer" id="cartDrawer" aria-label="Shopping Cart">
+    <div class="drawer-header">
+      <h3>My Cart (<span id="drawerCount">0</span>)</h3>
+      <button class="close-btn" onclick="closeAllOverlays()" aria-label="Close Cart">&times;</button>
+    </div>
+
+    <div class="drawer-body" id="cartDrawerBody"></div>
+
+    <div class="drawer-footer" id="cartDrawerFooter" style="display:none;">
+      <div>
+        <div style="font-size:16px;font-weight:800;" id="footerTotalAmount">₹0</div>
+        <div style="font-size:11px;color:var(--fk-green);font-weight:700;" id="footerSaveText"></div>
+      </div>
+      <button class="btn-place-order" onclick="placeOrder()">Place Order</button>
+    </div>
+  </aside>
+
+  <!-- ===== PRODUCT DETAIL MODAL ===== -->
+  <div class="modal-wrap" id="productModal">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="pmTitle">Product Details</h3>
+        <button class="close-btn" onclick="closeAllOverlays()" aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body" id="pmBody"></div>
+    </div>
+  </div>
+
+  <!-- ===== ACCOUNT / ORDERS MODAL ===== -->
+  <div class="modal-wrap" id="accountModal">
+    <div class="modal-card" style="max-width:540px;">
+      <div class="modal-header">
+        <h3>My Account &amp; Order History</h3>
+        <button class="close-btn" onclick="closeAllOverlays()" aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body" id="accountModalBody"></div>
+    </div>
+  </div>
+
+  <!-- ===== ORDER CONFIRMATION / PRINT BILL MODAL ===== -->
+  <div class="modal-wrap" id="orderModal">
+    <div class="modal-card" style="max-width:540px;" id="printableBill">
+      <div class="modal-header" style="background:var(--fk-green);">
+        <h3>✓ Order Placed Successfully</h3>
+        <button class="close-btn no-print" onclick="closeAllOverlays()" aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body" id="orderModalBody"></div>
+    </div>
+  </div>
+
+  <!-- ===== SHARE LINK MODAL (OPEN IN OTHER DEVICE) ===== -->
+  <div class="modal-wrap" id="shareModal">
+    <div class="modal-card" style="max-width:560px;">
+      <div class="modal-header">
+        <h3>🔗 Share Link (Open on Other Device)</h3>
+        <button class="close-btn" onclick="closeAllOverlays()" aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="share-status warn" id="shareStatusBox"></div>
+
+        <div style="font-size:12px;font-weight:700;margin-bottom:6px;color:#444;">What do you want to open on the other device?</div>
+        <div class="share-tabs">
+          <button class="share-tab active" id="stabHome" onclick="setShareTarget('home')">Store Home</button>
+          <button class="share-tab" id="stabAbout" onclick="setShareTarget('about')">About &amp; Map</button>
+          <button class="share-tab" id="stabProduct" onclick="setShareTarget('product')" style="display:none;">This Product</button>
+          <button class="share-tab" id="stabCart" onclick="setShareTarget('cart')">My Cart</button>
+        </div>
+
+        <div class="form-field">
+          <label for="customShareUrlInput">Public Website URL (optional override — saved on this device)</label>
+          <div class="inline-input-group">
+            <input type="url" id="customShareUrlInput" placeholder="https://username.github.io/aarav-enterprises/" autocomplete="off" />
+            <button class="btn-primary-solid" type="button" onclick="saveCustomShareUrl()">Save</button>
+            <button class="btn-outline" type="button" onclick="resetCustomShareUrl()" title="Clear saved link">Reset</button>
+          </div>
+          <div style="font-size:11px;color:var(--fk-muted);margin-top:4px;">
+            Permanent setup: Paste your hosted URL in <code>STORE_CONFIG.publicUrl</code> inside the HTML file.
+          </div>
+        </div>
+
+        <div class="share-url-preview">
+          <label for="finalShareUrlBox">Link to Share</label>
+          <div class="inline-input-group">
+            <input type="text" id="finalShareUrlBox" readonly aria-label="Generated Share Link" />
+            <button class="btn-primary-solid" type="button" onclick="copyShareModalLink()">Copy</button>
+          </div>
+        </div>
+
+        <div class="btn-row">
+          <button class="btn-green-solid" type="button" onclick="shareLinkOnWhatsApp()">WhatsApp Share</button>
+          <button class="btn-primary-solid" type="button" onclick="shareLinkNative()">Share Apps</button>
+          <a class="btn-outline" id="openShareUrlBtn" target="_blank" rel="noopener noreferrer">Open Link</a>
+          <button class="btn-orange-solid" type="button" onclick="downloadHtmlCopy()">Send HTML File</button>
+        </div>
+
+        <div class="qr-section" id="shareQrWrap">
+          <img id="shareQrImg" alt="QR Code to open store on another device" />
+          <div id="shareQrHint" style="font-size:12px;color:#555;font-weight:600;">Scan this QR code with another phone's camera to open instantly.</div>
+        </div>
+
+        <details class="share-guide">
+          <summary>How to get a link that opens on ANY phone? (Free, 2 minutes)</summary>
+          <ol>
+            <li>Save this code as <strong>index.html</strong>.</li>
+            <li>Upload it to <strong>GitHub Pages</strong>, <strong>Vercel</strong>, or drag-and-drop it on <strong>Netlify Drop</strong> (app.netlify.com/drop) to get a free <code>https://...</code> link.</li>
+            <li>Paste that <code>https://...</code> link in the box above (and into <code>STORE_CONFIG.publicUrl</code> in your code).</li>
+            <li>No internet host yet? Tap <strong>Send HTML File</strong> above and send the downloaded file via WhatsApp or Quick Share to open directly on another phone.</li>
+          </ol>
+        </details>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== TOAST ===== -->
+  <div class="toast" id="toast"></div>
+
+  <script>
+    /* =====================================================================
+       1. SHOP CONFIGURATION — Apne shop ka live URL, WhatsApp number / exact pin yahan update karein
+       ===================================================================== */
+    const STORE_CONFIG = {
+      name: "Aarav Enterprises",
+      hindiName: "आरव एंटरप्राइजेज",
+      address: "D. D. Complex, Raktu Tola More, In front of Indian Petrol Pump, Jitaura, Piro, Bhojpur, Bihar - 802159",
+      publicUrl: "",      // Hosted link yahan daalein, e.g. "https://username.github.io/aarav-enterprises/"
+      whatsappNumber: "", // Example: "919876543210" (91 + 10-digit number, bina + ya space ke)
+      lat: 25.33,         // Approximate Piro/Jitaura lat — Google Maps pin se exact value daal sakte hain
+      lng: 84.41,         // Approximate Piro/Jitaura lng
+      freeDeliveryAbove: 500,
+      deliveryFee: 30
+    };
+
+    const MAPS_URL = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(STORE_CONFIG.address);
+
+    /* Pack Tier Pricing Multipliers */
+    const PACK_TIERS = {
+      single:    { id: "single",    label: "1 Pack",      short: "Retail",    qty: 1,  extraOff: 0 },
+      wholesale: { id: "wholesale", label: "10 Packs",    short: "Wholesale", qty: 10, extraOff: 0.10 },
+      event:     { id: "event",     label: "20 Packs",    short: "Shaadi/Bulk", qty: 20, extraOff: 0.15 }
+    };
+
+    /* Sample / Editable Products Catalog — Apne asli rates yahan badal sakte hain */
+    const PRODUCTS = [
+      {
+        id: "dona-4",
+        name: '4" Paper Dona',
+        sizeLabel: '4 inch',
+        category: "small",
+        packInfo: "Pack of 100 pcs (Sample)",
+        material: "Food-grade laminated kraft paper",
+        useCase: "Prasad, Chutney, Panipuri, Tasting & Temple distribution",
+        mrp: 35,
+        price: 25,
+        rating: 4.7,
+        reviews: 184,
+        badge: "Budget Pick",
+        svgStyle: "dona",
+        rimColor: "#d4a373",
+        innerColor: "#fff8eb",
+        outerColor: "#a97142",
+        scale: 0.62
+      },
+      {
+        id: "dona-6",
+        name: '6" Paper Dona',
+        sizeLabel: '6 inch',
+        category: "small",
+        packInfo: "Pack of 100 pcs (Sample)",
+        material: "Silver-foil / thick leak-proof paper",
+        useCase: "Halwa, Chaat, Samosa, Jalebi & Evening snacks",
+        mrp: 55,
+        price: 42,
+        rating: 4.8,
+        reviews: 263,
+        badge: "Bestseller",
+        svgStyle: "dona",
+        rimColor: "#90a4ae",
+        innerColor: "#f7fafc",
+        outerColor: "#607d8b",
+        scale: 0.78
+      },
+      {
+        id: "dona-7",
+        name: '7" Paper Dona',
+        sizeLabel: '7 inch',
+        category: "standard",
+        packInfo: "Pack of 100 pcs (Sample)",
+        material: "Heavy-duty waterproof laminated sheet",
+        useCase: "Chowmein, Tikki-Chaat, Sabji-Puri & Stall serving",
+        mrp: 68,
+        price: 52,
+        rating: 4.9,
+        reviews: 342,
+        badge: "Top Rated",
+        svgStyle: "dona",
+        rimColor: "#66bb6a",
+        innerColor: "#f1f8e9",
+        outerColor: "#388e3c",
+        scale: 0.88
+      },
+      {
+        id: "dona-8",
+        name: '8" Paper Dona',
+        sizeLabel: '8 inch',
+        category: "standard",
+        packInfo: "Pack of 100 pcs (Sample)",
+        material: "Deep double-coated catering paper",
+        useCase: "Pulao, Chole-Chawal, Biryani & Full snack meal",
+        mrp: 85,
+        price: 66,
+        rating: 4.8,
+        reviews: 219,
+        badge: "Hot Deal",
+        svgStyle: "dona",
+        rimColor: "#c9975b",
+        innerColor: "#fff3e0",
+        outerColor: "#8d5b2b",
+        scale: 0.98
+      },
+      {
+        id: "dona-13",
+        name: '13" Dona (Jumbo)',
+        sizeLabel: '13 inch',
+        category: "jumbo",
+        packInfo: "Pack of 50 pcs (Sample)",
+        material: "Extra-rigid grand event paper sheet",
+        useCase: "Bhoj, Shaadi dinner, Full thali meal & Bhandara",
+        mrp: 130,
+        price: 98,
+        rating: 4.8,
+        reviews: 158,
+        badge: "Event Special",
+        svgStyle: "jumbo",
+        rimColor: "#2e7d32",
+        innerColor: "#e8f5e9",
+        outerColor: "#1b5e20",
+        scale: 1.05
+      },
+      {
+        id: "plate-6",
+        name: '6" Paper Plate',
+        sizeLabel: '6 inch',
+        category: "plate",
+        packInfo: "Pack of 100 pcs (Sample)",
+        material: "Stiff rim-pressed silver/white paper",
+        useCase: "Cake, Mithai, Kachori, Tea-time nashta & Office party",
+        mrp: 50,
+        price: 38,
+        rating: 4.7,
+        reviews: 291,
+        badge: "Fast Moving",
+        svgStyle: "plate",
+        rimColor: "#2874f0",
+        innerColor: "#ffffff",
+        outerColor: "#90caf9",
+        scale: 0.9
+      }
+    ];
+
+    /* =====================================================================
+       2. STORAGE HELPERS & APP STATE
+       ===================================================================== */
+    function safeGet(key, fallback) {
+      try {
+        const raw = localStorage.getItem(key);
+        return raw ? JSON.parse(raw) : fallback;
+      } catch (e) {
+        return fallback;
+      }
+    }
+
+    function safeSet(key, val) {
+      try {
+        localStorage.setItem(key, JSON.stringify(val));
+      } catch (e) {
+        /* ignore storage restrictions */
+      }
+    }
+
+    function safeReplaceHash(hash) {
+      try {
+        history.replaceState(null, "", hash);
+      } catch (e) {
+        /* ignore on restricted file/preview contexts */
+      }
+    }
+
+    let state = {
+      view: "home",
+      category: "all",
+      search: "",
+      packMode: "single",
+      cart: safeGet("ae_cart_v1", []),
+      wishlist: safeGet("ae_wishlist_v1", []),
+      orders: safeGet("ae_orders_v1", []),
+      profile: safeGet("ae_profile_v1", { name: "", phone: "", address: "", deliveryMode: "pickup" }),
+      customShareUrl: safeGet("ae_public_url_v1", ""),
+      slideIndex: 0
+    };
+
+    function escapeHtml(str) {
+      return String(str || "").replace(/[&<>"']/g, s => ({
+        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+      }[s]));
+    }
+
+    function calcTierPricing(product, tierId) {
+      const tier = PACK_TIERS[tierId] || PACK_TIERS.single;
+      const mrp = Math.round(product.mrp * tier.qty);
+      const price = Math.round(product.price * tier.qty * (1 - tier.extraOff));
+      const discount = mrp > 0 ? Math.round(((mrp - price) / mrp) * 100) : 0;
+      return { mrp, price, discount, tier };
+    }
+
+    /* =====================================================================
+       3. CUSTOM INLINE SVG GENERATOR (Zero external images, always crisp)
+       ===================================================================== */
+    function buildProductSvg(p) {
+      if (p.svgStyle === "plate") {
+        return `
+          <svg viewBox="0 0 220 150" role="img" aria-label="${escapeHtml(p.name)}">
+            <ellipse cx="110" cy="108" rx="74" ry="18" fill="rgba(0,0,0,0.08)"/>
+            <ellipse cx="110" cy="86" rx="76" ry="34" fill="${p.outerColor}"/>
+            <ellipse cx="110" cy="80" rx="76" ry="33" fill="${p.rimColor}"/>
+            <ellipse cx="110" cy="78" rx="68" ry="27" fill="#e3f2fd"/>
+            <ellipse cx="110" cy="78" rx="54" ry="20" fill="${p.innerColor}" stroke="#d0d7e2" stroke-width="1.5"/>
+            <ellipse cx="110" cy="78" rx="44" ry="15" fill="none" stroke="#e5ebf3" stroke-width="1.2" stroke-dasharray="4 3"/>
+            <rect x="78" y="18" width="64" height="22" rx="11" fill="#2874f0"/>
+            <text x="110" y="33" text-anchor="middle" font-size="11" font-weight="800" fill="#fff">${escapeHtml(p.sizeLabel.toUpperCase())}</text>
+          </svg>`;
+      }
+
+      if (p.svgStyle === "jumbo") {
+        return `
+          <svg viewBox="0 0 220 150" role="img" aria-label="${escapeHtml(p.name)}">
+            <ellipse cx="110" cy="112" rx="88" ry="18" fill="rgba(0,0,0,0.09)"/>
+            <path d="M22 72 Q35 112 110 112 Q185 112 198 72 Z" fill="${p.outerColor}"/>
+            <ellipse cx="110" cy="72" rx="88" ry="31" fill="${p.rimColor}"/>
+            <ellipse cx="110" cy="70" rx="76" ry="24" fill="${p.innerColor}"/>
+            <path d="M48 70 Q76 58 110 58 Q144 58 172 70" fill="none" stroke="#a5d6a7" stroke-width="2"/>
+            <path d="M58 78 Q82 88 110 88 Q138 88 162 78" fill="none" stroke="#a5d6a7" stroke-width="2"/>
+            <circle cx="110" cy="70" r="14" fill="#c8e6c9" opacity="0.6"/>
+            <rect x="64" y="14" width="92" height="22" rx="11" fill="#2e7d32"/>
+            <text x="110" y="29" text-anchor="middle" font-size="11" font-weight="800" fill="#fff">13" JUMBO</text>
+          </svg>`;
+      }
+
+      const s = p.scale;
+      const rx = Math.round(70 * s);
+      const ry = Math.round(24 * s);
+      const topY = 74;
+      const depth = Math.round(44 * s);
+      return `
+        <svg viewBox="0 0 220 150" role="img" aria-label="${escapeHtml(p.name)}">
+          <ellipse cx="110" cy="${topY + depth + 6}" rx="${rx - 4}" ry="${Math.max(9, Math.round(ry * 0.45))}" fill="rgba(0,0,0,0.09)"/>
+          <path d="M${110 - rx} ${topY} Q${110 - rx * 0.65} ${topY + depth} 110 ${topY + depth} Q${110 + rx * 0.65} ${topY + depth} ${110 + rx} ${topY} Z" fill="${p.outerColor}"/>
+          <path d="M${110 - rx * 0.9} ${topY + 12} Q${110 - rx * 0.5} ${topY + depth - 4} 110 ${topY + depth - 4} Q${110 + rx * 0.5} ${topY + depth - 4} ${110 + rx * 0.9} ${topY + 12}" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="1.5"/>
+          <ellipse cx="110" cy="${topY}" rx="${rx}" ry="${ry}" fill="${p.rimColor}"/>
+          <ellipse cx="110" cy="${topY - 2}" rx="${Math.round(rx * 0.86)}" ry="${Math.round(ry * 0.72)}" fill="${p.innerColor}"/>
+          <rect x="78" y="16" width="64" height="22" rx="11" fill="#172337"/>
+          <text x="110" y="31" text-anchor="middle" font-size="11" font-weight="800" fill="#ffe500">${escapeHtml(p.sizeLabel.toUpperCase())}</text>
+        </svg>`;
+    }
+
+    /* =====================================================================
+       4. NAVIGATION & DEEP-LINK ROUTING (#home, #about, #cat=..., #product=..., #cart=...)
+       ===================================================================== */
+    function navigate(target) {
+      const view = target === "about" ? "about" : "home";
+      state.view = view;
+      if (window.location.hash !== "#" + view) {
+        try {
+          history.pushState(null, "", "#" + view);
+        } catch (e) {
+          /* ignore restricted history context */
+        }
+      }
+      applyView();
+    }
+
+    function applyView() {
+      const isAbout = state.view === "about";
+      document.getElementById("homeView").classList.toggle("hidden", isAbout);
+      document.getElementById("aboutView").classList.toggle("hidden", !isAbout);
+      document.getElementById("navHomeBtn").classList.toggle("active", !isAbout);
+      document.getElementById("navAboutBtn").classList.toggle("active", isAbout);
+      document.getElementById("bnavHome").classList.toggle("active", !isAbout);
+      document.getElementById("bnavAbout").classList.toggle("active", isAbout);
+      window.scrollTo({ top: 0, behavior: "instant" });
+    }
+
+    function handleIncomingRoute() {
+      const rawHash = (window.location.hash || "").replace(/^#/, "").trim();
+      const queryParams = new URLSearchParams(window.location.search || "");
+
+      if (rawHash === "about" || queryParams.get("page") === "about") {
+        state.view = "about";
+        applyView();
+        return;
+      }
+
+      if (!rawHash || rawHash === "home") {
+        state.view = "home";
+        applyView();
+        if (queryParams.get("product")) {
+          const qpId = queryParams.get("product");
+          const qpTier = PACK_TIERS[queryParams.get("tier")] ? queryParams.get("tier") : "single";
+          if (PRODUCTS.some(p => p.id === qpId)) openProductModal(qpId, qpTier);
+        }
+        if (queryParams.get("cart")) {
+          importCartFromString(queryParams.get("cart"));
+        }
+        return;
+      }
+
+      const params = new URLSearchParams(rawHash);
+      state.view = "home";
+      applyView();
+
+      const catParam = params.get("cat") || params.get("category");
+      if (catParam && ["all", "small", "standard", "jumbo", "plate", "wishlist"].includes(catParam)) {
+        selectCategory(catParam);
+        scrollToProducts();
+      }
+
+      const prodParam = params.get("product");
+      if (prodParam && PRODUCTS.some(p => p.id === prodParam)) {
+        const tierParam = params.get("tier");
+        const validTier = PACK_TIERS[tierParam] ? tierParam : "single";
+        openProductModal(prodParam, validTier);
+      }
+
+      const cartParam = params.get("cart");
+      if (cartParam) {
+        importCartFromString(cartParam);
+        safeReplaceHash("#home");
+      }
+    }
+
+    window.addEventListener("hashchange", handleIncomingRoute);
+
+    function scrollToProducts() {
+      const el = document.getElementById("productsSection");
+      if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+
+    /* =====================================================================
+       5. CATEGORY, PACK TIER & SEARCH
+       ===================================================================== */
+    function selectCategory(cat) {
+      state.category = cat;
+      if (cat !== "wishlist") state.search = "";
+      document.getElementById("searchInputDesktop").value = "";
+      document.getElementById("searchInputMobile").value = "";
+
+      document.querySelectorAll("#categoryStrip .cat-item").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.cat === cat);
+      });
+
+      const titles = {
+        all: "Deals of the Day — Dona & Paper Plates",
+        small: 'Small Paper Dona (4" & 6")',
+        standard: 'Standard Paper Dona (7" & 8")',
+        jumbo: 'Jumbo 13" Dona — Shaadi & Bhoj Special',
+        plate: 'Disposable 6" Paper Plate',
+        wishlist: "Your Saved Items (Wishlist)"
+      };
+      document.getElementById("sectionHeading").textContent = titles[cat] || titles.all;
+      renderProducts();
+    }
+
+    function setPackMode(mode) {
+      state.packMode = mode;
+      document.getElementById("tierSingleBtn").classList.toggle("active", mode === "single");
+      document.getElementById("tierWholesaleBtn").classList.toggle("active", mode === "wholesale");
+      document.getElementById("tierEventBtn").classList.toggle("active", mode === "event");
+      renderProducts();
+    }
+
+    function setupSearchInput(inputId, suggId) {
+      const input = document.getElementById(inputId);
+      const box = document.getElementById(suggId);
+
+      input.addEventListener("input", () => {
+        const q = input.value.trim().toLowerCase();
+        state.search = q;
+        if (state.view !== "home") navigate("home");
+
+        if (!q) {
+          box.classList.remove("open");
+          renderProducts();
+          return;
+        }
+
+        const matches = PRODUCTS.filter(p =>
+          (p.name + " " + p.sizeLabel + " " + p.material + " " + p.useCase + " " + p.category).toLowerCase().includes(q)
+        );
+
+        if (matches.length === 0) {
+          box.innerHTML = `<div class="suggestion-item"><span>No item found for "${escapeHtml(q)}"</span></div>`;
+        } else {
+          box.innerHTML = matches.map(p => `
+            <div class="suggestion-item" onclick="openProductModal('${p.id}'); closeSuggestions();">
+              <span>🔍 ${escapeHtml(p.name)}</span>
+              <span class="s-price">₹${p.price}</span>
+            </div>`).join("");
+        }
+        box.classList.add("open");
+        renderProducts();
+      });
+
+      input.addEventListener("keydown", e => {
+        if (e.key === "Enter") {
+          box.classList.remove("open");
+          triggerSearch(inputId);
+        }
+      });
+    }
+
+    function triggerSearch(inputId) {
+      state.search = document.getElementById(inputId).value.trim().toLowerCase();
+      closeSuggestions();
+      if (state.view !== "home") navigate("home");
+      renderProducts();
+      scrollToProducts();
+    }
+
+    function closeSuggestions() {
+      document.getElementById("suggestionsDesktop").classList.remove("open");
+      document.getElementById("suggestionsMobile").classList.remove("open");
+    }
+
+    document.addEventListener("click", e => {
+      if (!e.target.closest(".search-wrap")) closeSuggestions();
+    });
+
+    /* =====================================================================
+       6. RENDER PRODUCT GRID
+       ===================================================================== */
+    function renderProducts() {
+      const grid = document.getElementById("productGrid");
+      const sort = document.getElementById("sortSelect").value;
+
+      let list = PRODUCTS.filter(p => {
+        if (state.category === "wishlist" && !state.wishlist.includes(p.id)) return false;
+        if (state.category !== "all" && state.category !== "wishlist" && p.category !== state.category) return false;
+        if (state.search) {
+          const hay = (p.name + " " + p.sizeLabel + " " + p.material + " " + p.useCase + " " + p.category).toLowerCase();
+          if (!hay.includes(state.search)) return false;
+        }
+        return true;
+      });
+
+      list = [...list];
+      if (sort === "price-asc") list.sort((a, b) => a.price - b.price);
+      else if (sort === "price-desc") list.sort((a, b) => b.price - a.price);
+      else if (sort === "discount") {
+        list.sort((a, b) => calcTierPricing(b, state.packMode).discount - calcTierPricing(a, state.packMode).discount);
+      }
+
+      if (list.length === 0) {
+        grid.innerHTML = `
+          <div class="empty-state">
+            <div style="font-size:40px;">🔍</div>
+            <h3>Koi product nahi mila</h3>
+            <p>Search clear karke ya "All Items" par click karke dekhein.</p>
+            <button class="btn-primary-solid" style="margin-top:12px;" onclick="selectCategory('all')">Show All Products</button>
+          </div>`;
+        return;
+      }
+
+      grid.innerHTML = list.map(p => {
+        const { mrp, price, discount, tier } = calcTierPricing(p, state.packMode);
+        const saved = state.wishlist.includes(p.id);
+        const cartKey = `${p.id}__${tier.id}`;
+        const existing = state.cart.find(item => item.key === cartKey);
+
+        const actionHtml = existing
+          ? `
+            <div class="inline-stepper">
+              <button onclick="updateCartQty('${cartKey}', -1)" aria-label="Decrease">−</button>
+              <span>${existing.qty}</span>
+              <button onclick="updateCartQty('${cartKey}', 1)" aria-label="Increase">+</button>
+            </div>
+            <button class="btn-buy" onclick="openCartDrawer()">Go Cart</button>`
+          : `
+            <button class="btn-add" onclick="addToCart('${p.id}', '${tier.id}')">Add</button>
+            <button class="btn-buy" onclick="buyNow('${p.id}', '${tier.id}')">Buy Now</button>`;
+
+        return `
+          <article class="product-card">
+            <span class="card-badge">${escapeHtml(p.badge)}</span>
+            <button class="wishlist-btn ${saved ? "saved" : ""}" onclick="toggleWishlist('${p.id}')" aria-label="Save item">
+              ${saved ? "♥" : "♡"}
+            </button>
+            <div class="product-thumb" onclick="openProductModal('${p.id}')">
+              ${buildProductSvg(p)}
+            </div>
+            <div class="product-title" onclick="openProductModal('${p.id}')">${escapeHtml(p.name)}</div>
+            <div class="product-sub">${escapeHtml(p.packInfo)}</div>
+            <div class="rating-row">
+              <span class="rating-pill">${p.rating} ★</span>
+              <span class="rating-count">(${p.reviews})</span>
+              <span class="assured-chip">Direct</span>
+            </div>
+            <div class="price-row">
+              <span class="price-now">₹${price}</span>
+              <span class="price-mrp">₹${mrp}</span>
+              <span class="price-off">${discount}% off</span>
+            </div>
+            <div class="pack-hint">${escapeHtml(tier.label)} • ${escapeHtml(tier.short)}${tier.extraOff > 0 ? ` (Extra ${Math.round(tier.extraOff * 100)}% off)` : ""}</div>
+            <div class="card-actions">${actionHtml}</div>
+          </article>`;
+      }).join("");
+    }
+
+    function toggleWishlist(id) {
+      const idx = state.wishlist.indexOf(id);
+      if (idx >= 0) {
+        state.wishlist.splice(idx, 1);
+        showToast("Wishlist se hata diya gaya");
+      } else {
+        state.wishlist.push(id);
+        showToast("Wishlist mein save ho gaya ❤️");
+      }
+      safeSet("ae_wishlist_v1", state.wishlist);
+      renderProducts();
+    }
+
+    /* =====================================================================
+       7. PRODUCT DETAIL MODAL
+       ===================================================================== */
+    let activeModalTier = "single";
+
+    function openProductModal(productId, initialTier) {
+      const p = PRODUCTS.find(x => x.id === productId);
+      if (!p) return;
+      activeModalTier = initialTier || state.packMode || "single";
+      document.getElementById("pmTitle").textContent = p.name;
+      renderProductModalContent(p);
+      openModal("productModal");
+    }
+
+    function renderProductModalContent(p) {
+      const { mrp, price, discount, tier } = calcTierPricing(p, activeModalTier);
+      const tierBtns = Object.values(PACK_TIERS).map(t => {
+        const tp = calcTierPricing(p, t.id);
+        return `
+          <button class="tier-btn ${t.id === activeModalTier ? "active" : ""}" onclick="selectModalTier('${p.id}', '${t.id}')">
+            <strong>${t.label}</strong>
+            <span>₹${tp.price} (${t.short})</span>
+          </button>`;
+      }).join("");
+
+      document.getElementById("pmBody").innerHTML = `
+        <div class="detail-grid">
+          <div class="detail-img-box">${buildProductSvg(p)}</div>
+          <div>
+            <div style="font-size:12px;color:var(--fk-muted);margin-bottom:4px;">Aarav Enterprises • ${escapeHtml(p.badge)}</div>
+            <h2 style="font-size:20px;margin-bottom:6px;">${escapeHtml(p.name)}</h2>
+            <div class="rating-row" style="margin-bottom:10px;">
+              <span class="rating-pill">${p.rating} ★</span>
+              <span class="rating-count">${p.reviews} sample ratings</span>
+              <span class="assured-chip">Jitaura Direct</span>
+            </div>
+            <div class="price-row" style="margin-bottom:8px;">
+              <span style="font-size:24px;font-weight:800;">₹${price}</span>
+              <span class="price-mrp" style="font-size:14px;">₹${mrp}</span>
+              <span class="price-off" style="font-size:13.5px;">${discount}% off</span>
+            </div>
+
+            <div style="font-size:12.5px;font-weight:700;margin-top:8px;">Select Pack Option:</div>
+            <div class="tier-options">${tierBtns}</div>
+
+            <p style="font-size:13px;margin-bottom:6px;"><strong>Material:</strong> ${escapeHtml(p.material)}</p>
+            <p style="font-size:13px;margin-bottom:6px;"><strong>Packing:</strong> ${escapeHtml(p.packInfo)} × ${tier.qty}</p>
+            <p style="font-size:13px;margin-bottom:14px;"><strong>Best For:</strong> ${escapeHtml(p.useCase)}</p>
+
+            <div style="display:flex;gap:8px;margin-bottom:8px;">
+              <button class="btn-add" style="padding:12px;" onclick="addToCart('${p.id}', '${tier.id}'); closeAllOverlays();">Add to Cart</button>
+              <button class="btn-buy" style="padding:12px;" onclick="buyNow('${p.id}', '${tier.id}')">Buy Now</button>
+            </div>
+            <button class="btn-outline" style="width:100%;" onclick="openShareModal('product', '${p.id}', '${tier.id}')">🔗 Share This Product Link</button>
+          </div>
+        </div>`;
+    }
+
+    function selectModalTier(productId, tierId) {
+      activeModalTier = tierId;
+      const p = PRODUCTS.find(x => x.id === productId);
+      if (p) renderProductModalContent(p);
+    }
+
+    /* =====================================================================
+       8. CART LOGIC & CHECKOUT
+       ===================================================================== */
+    function addToCart(productId, tierId) {
+      const p = PRODUCTS.find(x => x.id === productId);
+      if (!p) return;
+      const tier = PACK_TIERS[tierId] || PACK_TIERS.single;
+      const key = `${p.id}__${tier.id}`;
+      const existing = state.cart.find(item => item.key === key);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        state.cart.push({ key, productId: p.id, tierId: tier.id, qty: 1 });
+      }
+      saveCart();
+      showToast(`${p.name} (${tier.label}) cart mein jud gaya!`);
+    }
+
+    function buyNow(productId, tierId) {
+      addToCart(productId, tierId);
+      closeAllOverlays();
+      openCartDrawer();
+    }
+
+    function updateCartQty(key, delta) {
+      const idx = state.cart.findIndex(item => item.key === key);
+      if (idx === -1) return;
+      state.cart[idx].qty += delta;
+      if (state.cart[idx].qty <= 0) state.cart.splice(idx, 1);
+      saveCart();
+      if (document.getElementById("cartDrawer").classList.contains("open")) {
+        renderCartDrawer();
+      }
+    }
+
+    function removeFromCart(key) {
+      state.cart = state.cart.filter(item => item.key !== key);
+      saveCart();
+      renderCartDrawer();
+      showToast("Item cart se hata diya");
+    }
+
+    function saveCart() {
+      safeSet("ae_cart_v1", state.cart);
+      updateCartBadges();
+      renderProducts();
+    }
+
+    function encodeCartForHash() {
+      return state.cart
+        .filter(item => PRODUCTS.some(p => p.id === item.productId) && PACK_TIERS[item.tierId])
+        .map(item => {
+          const safeQty = Math.min(999, Math.max(1, parseInt(item.qty, 10) || 1));
+          return `${item.productId}:${item.tierId}:${safeQty}`;
+        })
+        .join(",");
+    }
+
+    function importCartFromString(cartStr) {
+      if (!cartStr) return;
+      let loadedCount = 0;
+      cartStr.split(",").forEach(entry => {
+        const parts = entry.split(":");
+        if (parts.length !== 3) return;
+        const [productId, tierId, qtyStr] = parts;
+        if (!PRODUCTS.some(p => p.id === productId)) return;
+        if (!PACK_TIERS[tierId]) return;
+        const qty = Math.min(999, Math.max(1, parseInt(qtyStr, 10) || 0));
+        if (!qty) return;
+
+        const key = `${productId}__${tierId}`;
+        const existing = state.cart.find(item => item.key === key);
+        if (existing) {
+          existing.qty = qty;
+        } else {
+          state.cart.push({ key, productId, tierId, qty });
+        }
+        loadedCount += 1;
+      });
+
+      if (loadedCount > 0) {
+        saveCart();
+        openCartDrawer();
+        showToast(`Shared link se ${loadedCount} item(s) cart mein load ho gaye!`);
+      }
+    }
+
+    function updateCartBadges() {
+      const totalItems = state.cart.reduce((sum, i) => sum + i.qty, 0);
+      const b1 = document.getElementById("cartBadgeHeader");
+      const b2 = document.getElementById("cartBadgeBottom");
+      b1.textContent = totalItems;
+      b2.textContent = totalItems;
+      b1.classList.toggle("show", totalItems > 0);
+      b2.classList.toggle("show", totalItems > 0);
+      document.getElementById("drawerCount").textContent = totalItems;
+    }
+
+    function getCartTotals() {
+      let totalMrp = 0;
+      let subtotal = 0;
+      const lines = [];
+
+      state.cart.forEach(item => {
+        const p = PRODUCTS.find(x => x.id === item.productId);
+        if (!p) return;
+        const tp = calcTierPricing(p, item.tierId);
+        totalMrp += tp.mrp * item.qty;
+        subtotal += tp.price * item.qty;
+        lines.push({ ...item, product: p, unitMrp: tp.mrp, unitPrice: tp.price, tier: tp.tier });
+      });
+
+      const mode = state.profile.deliveryMode || "pickup";
+      const delivery = (mode === "delivery" && subtotal > 0 && subtotal < STORE_CONFIG.freeDeliveryAbove)
+        ? STORE_CONFIG.deliveryFee : 0;
+      const totalSavings = totalMrp - subtotal;
+      const grandTotal = subtotal + delivery;
+      return { lines, totalMrp, subtotal, delivery, totalSavings, grandTotal, mode };
+    }
+
+    function openCartDrawer() {
+      closeAllOverlays(false);
+      renderCartDrawer();
+      document.getElementById("overlay").classList.add("open");
+      document.getElementById("cartDrawer").classList.add("open");
+    }
+
+    function renderCartDrawer() {
+      const body = document.getElementById("cartDrawerBody");
+      const footer = document.getElementById("cartDrawerFooter");
+      const totals = getCartTotals();
+
+      if (totals.lines.length === 0) {
+        footer.style.display = "none";
+        body.innerHTML = `
+          <div class="box-card empty-state" style="padding:44px 16px;">
+            <div style="font-size:48px;">🛒</div>
+            <h3>Aapka cart khaali hai!</h3>
+            <p>Dona ya Paper Plate add karein aur order lagayein.</p>
+            <button class="btn-primary-solid" style="margin-top:14px;" onclick="closeAllOverlays()">Shop Now</button>
+          </div>`;
+        return;
+      }
+
+      const itemsHtml = totals.lines.map(l => `
+        <div class="cart-item">
+          <div class="cart-thumb">${buildProductSvg(l.product)}</div>
+          <div class="cart-info">
+            <h4>${escapeHtml(l.product.name)}</h4>
+            <div class="tier-meta">${escapeHtml(l.tier.label)} • ${escapeHtml(l.tier.short)}</div>
+            <div>
+              <span class="c-price">₹${l.unitPrice * l.qty}</span>
+              <span class="c-mrp">₹${l.unitMrp * l.qty}</span>
+            </div>
+            <div class="cart-qty-row">
+              <div class="qty-ctrl">
+                <button onclick="updateCartQty('${l.key}', -1)">−</button>
+                <strong>${l.qty}</strong>
+                <button onclick="updateCartQty('${l.key}', 1)">+</button>
+              </div>
+              <button class="remove-link" onclick="removeFromCart('${l.key}')">REMOVE</button>
+            </div>
+          </div>
+        </div>`).join("");
+
+      const shareCartCardHtml = `
+        <div class="box-card" style="display:flex;align-items:center;justify-content:space-between;gap:10px;">
+          <div style="font-size:12px;color:#444;">
+            <strong>Open Cart on Other Device?</strong><br />
+            <span style="color:var(--fk-muted);">Send this exact cart as a link.</span>
+          </div>
+          <button class="btn-outline" style="white-space:nowrap;padding:7px 10px;font-size:12px;" onclick="openShareModal('cart')">🔗 Share Cart</button>
+        </div>`;
+
+      const customerHtml = `
+        <div class="box-card">
+          <h4>Customer &amp; Pickup / Delivery</h4>
+          <div class="form-field">
+            <label for="custName">Naam *</label>
+            <input id="custName" type="text" placeholder="Apna naam likhein" value="${escapeHtml(state.profile.name)}" />
+          </div>
+          <div class="form-field">
+            <label for="custPhone">Mobile Number *</label>
+            <input id="custPhone" type="tel" maxlength="10" placeholder="10-digit mobile number" value="${escapeHtml(state.profile.phone)}" />
+          </div>
+          <div class="form-field">
+            <label for="custMode">Order Type</label>
+            <select id="custMode" onchange="changeDeliveryMode(this.value)">
+              <option value="pickup" ${totals.mode === "pickup" ? "selected" : ""}>Shop Pickup — D. D. Complex, Jitaura (FREE)</option>
+              <option value="delivery" ${totals.mode === "delivery" ? "selected" : ""}>Local Delivery (₹${STORE_CONFIG.freeDeliveryAbove}+ FREE)</option>
+            </select>
+          </div>
+          <div class="form-field" id="addrWrap" style="${totals.mode === "delivery" ? "" : "display:none;"}">
+            <label for="custAddr">Gaon / Delivery Pata</label>
+            <textarea id="custAddr" rows="2" placeholder="Gaon / Mohalla, Piro...">${escapeHtml(state.profile.address)}</textarea>
+          </div>
+        </div>`;
+
+      const summaryHtml = `
+        <div class="box-card">
+          <h4>Price Details</h4>
+          <div class="summary-row"><span>Price (${totals.lines.reduce((s, l) => s + l.qty, 0)} items)</span><span>₹${totals.totalMrp}</span></div>
+          <div class="summary-row"><span>Discount</span><span style="color:var(--fk-green);font-weight:700;">− ₹${totals.totalSavings}</span></div>
+          <div class="summary-row"><span>Delivery Charges</span><span style="color:${totals.delivery === 0 ? "var(--fk-green)" : "inherit"};font-weight:600;">${totals.delivery === 0 ? "FREE" : "₹" + totals.delivery}</span></div>
+          <div class="summary-row total"><span>Total Amount</span><span>₹${totals.grandTotal}</span></div>
+          <div class="save-banner">You will save ₹${totals.totalSavings} on this order</div>
+        </div>`;
+
+      body.innerHTML = itemsHtml + shareCartCardHtml + customerHtml + summaryHtml;
+      footer.style.display = "flex";
+      document.getElementById("footerTotalAmount").textContent = "₹" + totals.grandTotal;
+      document.getElementById("footerSaveText").textContent = `Save ₹${totals.totalSavings}`;
+    }
+
+    function changeDeliveryMode(mode) {
+      persistProfileInputs();
+      state.profile.deliveryMode = mode;
+      safeSet("ae_profile_v1", state.profile);
+      renderCartDrawer();
+    }
+
+    function persistProfileInputs() {
+      const n = document.getElementById("custName");
+      const ph = document.getElementById("custPhone");
+      const ad = document.getElementById("custAddr");
+      const md = document.getElementById("custMode");
+      if (n) state.profile.name = n.value.trim();
+      if (ph) state.profile.phone = ph.value.replace(/\D/g, "").slice(0, 10);
+      if (ad) state.profile.address = ad.value.trim();
+      if (md) state.profile.deliveryMode = md.value;
+    }
+
+    function placeOrder() {
+      persistProfileInputs();
+      if (!state.profile.name) {
+        showToast("Kripya apna naam likhein");
+        document.getElementById("custName")?.focus();
+        return;
+      }
+      if (state.profile.phone.length < 10) {
+        showToast("Sahi 10-digit mobile number daalein");
+        document.getElementById("custPhone")?.focus();
+        return;
+      }
+      if (state.profile.deliveryMode === "delivery" && !state.profile.address) {
+        showToast("Delivery ke liye gaon/pata likhein");
+        document.getElementById("custAddr")?.focus();
+        return;
+      }
+
+      const totals = getCartTotals();
+      if (totals.lines.length === 0) return;
+
+      safeSet("ae_profile_v1", state.profile);
+      updateLoginLabel();
+
+      const orderId = "AE-" + Date.now().toString().slice(-6);
+      const orderRecord = {
+        id: orderId,
+        date: new Date().toLocaleString("en-IN"),
+        customer: { ...state.profile },
+        items: totals.lines.map(l => ({
+          name: l.product.name,
+          tier: l.tier.label,
+          qty: l.qty,
+          amount: l.unitPrice * l.qty
+        })),
+        subtotal: totals.subtotal,
+        delivery: totals.delivery,
+        savings: totals.totalSavings,
+        total: totals.grandTotal
+      };
+
+      state.orders.unshift(orderRecord);
+      safeSet("ae_orders_v1", state.orders);
+      state.cart = [];
+      saveCart();
+
+      showOrderConfirmation(orderRecord);
+    }
+
+    let lastOrderText = "";
+
+    function showOrderConfirmation(order) {
+      const itemsText = order.items.map(i => `• ${i.name} (${i.tier}) × ${i.qty} = ₹${i.amount}`).join("\n");
+      lastOrderText =
+        `🛍️ *New Order — Aarav Enterprises*\n` +
+        `Order ID: ${order.id}\n` +
+        `Date: ${order.date}\n` +
+        `Name: ${order.customer.name}\n` +
+        `Phone: ${order.customer.phone}\n` +
+        `Mode: ${order.customer.deliveryMode === "delivery" ? "Local Delivery — " + order.customer.address : "Shop Pickup (Jitaura)"}\n\n` +
+        `*Items:*\n${itemsText}\n\n` +
+        `Delivery: ${order.delivery === 0 ? "FREE" : "₹" + order.delivery}\n` +
+        `*Grand Total: ₹${order.total}* (Saved ₹${order.savings})`;
+
+      const rows = order.items.map(i => `
+        <div class="summary-row">
+          <span>${escapeHtml(i.name)} (${escapeHtml(i.tier)}) × ${i.qty}</span>
+          <strong>₹${i.amount}</strong>
+        </div>`).join("");
+
+      document.getElementById("orderModalBody").innerHTML = `
+        <div style="margin-bottom:10px;">
+          <div style="font-size:13px;color:var(--fk-muted);">Order ID: <strong>${escapeHtml(order.id)}</strong> • ${escapeHtml(order.date)}</div>
+          <div style="font-size:14px;margin-top:4px;"><strong>${escapeHtml(order.customer.name)}</strong> (${escapeHtml(order.customer.phone)})</div>
+          <div style="font-size:12.5px;color:#555;">${order.customer.deliveryMode === "delivery" ? "Delivery: " + escapeHtml(order.customer.address) : "Pickup: D. D. Complex, Raktu Tola More, Jitaura"}</div>
+        </div>
+        <div style="border-top:1px solid var(--fk-border);border-bottom:1px solid var(--fk-border);padding:10px 0;margin-bottom:12px;">
+          ${rows}
+          <div class="summary-row" style="margin-top:6px;"><span>Delivery</span><span>${order.delivery === 0 ? "FREE" : "₹" + order.delivery}</span></div>
+          <div class="summary-row total"><span>Total Payable</span><span>₹${order.total}</span></div>
+          <div style="font-size:12px;color:var(--fk-green);font-weight:700;">Total Savings: ₹${order.savings}</div>
+        </div>
+        <p style="font-size:11.5px;color:var(--fk-muted);margin-bottom:12px;">* Yeh demo rate par order slip hai. Final bill shop rate se confirm karein.</p>
+        <div class="btn-row no-print">
+          <button class="btn-green-solid" onclick="sendOrderOnWhatsApp()">WhatsApp Order</button>
+          <button class="btn-primary-solid" onclick="copyText(lastOrderText, 'Order bill copy ho gaya!')">Copy Bill</button>
+          <button class="btn-outline" onclick="window.print()">Print Bill</button>
+        </div>`;
+
+      openModal("orderModal");
+    }
+
+    function sendOrderOnWhatsApp() {
+      const cleanNum = (STORE_CONFIG.whatsappNumber || "").replace(/\D/g, "");
+      if (!cleanNum) {
+        copyText(lastOrderText, "Bill copy ho gaya! STORE_CONFIG.whatsappNumber mein apna number daalein.");
+        return;
+      }
+      const url = `https://wa.me/${cleanNum}?text=${encodeURIComponent(lastOrderText)}`;
+      window.open(url, "_blank", "noopener,noreferrer");
+    }
+
+    /* =====================================================================
+       9. ACCOUNT & ORDER HISTORY MODAL
+       ===================================================================== */
+    function updateLoginLabel() {
+      const btn = document.getElementById("loginBtn");
+      btn.textContent = state.profile.name ? state.profile.name.split(" ")[0] : "Login";
+    }
+
+    function openAccountModal() {
+      const historyHtml = state.orders.length === 0
+        ? `<p style="font-size:13px;color:var(--fk-muted);">Abhi tak koi order nahi hua hai.</p>`
+        : state.orders.slice(0, 15).map(o => `
+            <div class="order-card">
+              <div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:4px;">
+                <strong>${escapeHtml(o.id)}</strong>
+                <span style="color:var(--fk-green);font-weight:700;">₹${o.total}</span>
+              </div>
+              <div style="font-size:11.5px;color:var(--fk-muted);margin-bottom:4px;">${escapeHtml(o.date)} • ${o.items.length} item(s)</div>
+              <div style="font-size:12px;">${o.items.map(i => `${escapeHtml(i.name)} × ${i.qty}`).join(", ")}</div>
+            </div>`).join("");
+
+      document.getElementById("accountModalBody").innerHTML = `
+        <div style="margin-bottom:16px;">
+          <h4 style="margin-bottom:8px;font-size:14px;">Customer Profile</h4>
+          <div class="form-field"><label>Full Name</label><input id="profName" type="text" value="${escapeHtml(state.profile.name)}" placeholder="Naam likhein" /></div>
+          <div class="form-field"><label>Mobile Number</label><input id="profPhone" type="tel" maxlength="10" value="${escapeHtml(state.profile.phone)}" placeholder="10-digit number" /></div>
+          <div class="form-field"><label>Village / Address</label><input id="profAddr" type="text" value="${escapeHtml(state.profile.address)}" placeholder="Pata likhein" /></div>
+          <button class="btn-primary-solid" onclick="saveProfileFromModal()">Save Profile</button>
+        </div>
+        <div style="border-top:1px solid var(--fk-border);padding-top:12px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <h4 style="font-size:14px;">Recent Orders (${state.orders.length})</h4>
+            ${state.orders.length ? `<button class="remove-link" onclick="clearOrderHistory()">Clear</button>` : ""}
+          </div>
+          ${historyHtml}
+        </div>`;
+
+      openModal("accountModal");
+    }
+
+    function saveProfileFromModal() {
+      state.profile.name = document.getElementById("profName").value.trim();
+      state.profile.phone = document.getElementById("profPhone").value.replace(/\D/g, "").slice(0, 10);
+      state.profile.address = document.getElementById("profAddr").value.trim();
+      safeSet("ae_profile_v1", state.profile);
+      updateLoginLabel();
+      showToast("Profile save ho gaya!");
+      closeAllOverlays();
+    }
+
+    function clearOrderHistory() {
+      state.orders = [];
+      safeSet("ae_orders_v1", state.orders);
+      openAccountModal();
+      showToast("Order history clear ho gayi");
+    }
+
+    /* =====================================================================
+       10. SHARE LINK SYSTEM (OPEN ON OTHER DEVICE), QR, GPS & COPY TOOLS
+       ===================================================================== */
+    let shareCtx = {
+      target: "home",
+      productId: null,
+      tierId: "single"
+    };
+
+    function normalizeHttpUrl(raw) {
+      const val = String(raw || "").trim();
+      if (!val) return "";
+      let candidate = val;
+      if (!/^[a-zA-Z][a-zA-Z0-9+.-]*:/.test(candidate)) {
+        if (candidate.includes(".") && !/\s/.test(candidate)) {
+          candidate = "https://" + candidate;
+        } else {
+          return "";
+        }
+      }
+      try {
+        const parsed = new URL(candidate);
+        if (parsed.protocol !== "http:" && parsed.protocol !== "https:") return "";
+        return parsed.origin + parsed.pathname;
+      } catch (e) {
+        return "";
+      }
+    }
+
+    function classifyUrl(rawUrl) {
+      try {
+        const parsed = new URL(rawUrl);
+        if (parsed.protocol !== "http:" && parsed.protocol !== "https:") {
+          return { kind: "local", validHttp: false };
+        }
+        const host = parsed.hostname.toLowerCase();
+        if (host === "localhost" || host === "0.0.0.0" || host === "[::1]" || /^127\./.test(host)) {
+          return { kind: "localhost", validHttp: true };
+        }
+        if (/^192\.168\./.test(host) || /^10\./.test(host) || /^172\.(1[6-9]|2\d|3[0-1])\./.test(host)) {
+          return { kind: "lan", validHttp: true };
+        }
+        return { kind: "public", validHttp: true };
+      } catch (e) {
+        return { kind: "local", validHttp: false };
+      }
+    }
+
+    function getBaseShareUrl() {
+      const saved = normalizeHttpUrl(state.customShareUrl);
+      if (saved) return saved;
+      const configured = normalizeHttpUrl(STORE_CONFIG.publicUrl);
+      if (configured) return configured;
+      return window.location.href.split("#")[0].split("?")[0];
+    }
+
+    function buildSharePayload() {
+      const base = getBaseShareUrl();
+      const info = classifyUrl(base);
+      let url = base;
+      let text = `${STORE_CONFIG.name} (${STORE_CONFIG.hindiName}), Jitaura — Paper Dona & Plates online catalog dekhein:`;
+
+      if (shareCtx.target === "about") {
+        url = base + "#about";
+        text = `${STORE_CONFIG.name}, D. D. Complex, Jitaura — Address, team aur Google Maps location dekhein:`;
+      } else if (shareCtx.target === "product" && shareCtx.productId) {
+        const p = PRODUCTS.find(x => x.id === shareCtx.productId);
+        const tier = PACK_TIERS[shareCtx.tierId] || PACK_TIERS.single;
+        if (p) {
+          const tp = calcTierPricing(p, tier.id);
+          url = `${base}#product=${encodeURIComponent(p.id)}&tier=${encodeURIComponent(tier.id)}`;
+          text = `${STORE_CONFIG.name} — ${p.name} (${tier.label}: ₹${tp.price}) dekhein:`;
+        }
+      } else if (shareCtx.target === "cart") {
+        const encoded = encodeCartForHash();
+        if (encoded) {
+          url = `${base}#cart=${encoded}`;
+          const count = state.cart.reduce((s, i) => s + i.qty, 0);
+          text = `${STORE_CONFIG.name} — Mera cart (${count} item${count > 1 ? "s" : ""}) is link se seedha kholein:`;
+        }
+      }
+
+      return { url, text, info };
+    }
+
+    function openShareModal(target, productId, tierId) {
+      shareCtx.productId = productId || null;
+      shareCtx.tierId = tierId || state.packMode || "single";
+
+      if (target) {
+        shareCtx.target = target;
+      } else if (state.view === "about") {
+        shareCtx.target = "about";
+      } else {
+        shareCtx.target = "home";
+      }
+
+      if (shareCtx.target === "cart" && state.cart.length === 0) {
+        shareCtx.target = "home";
+      }
+
+      const input = document.getElementById("customShareUrlInput");
+      input.value = state.customShareUrl || normalizeHttpUrl(STORE_CONFIG.publicUrl) || "";
+      refreshShareModalUi();
+      openModal("shareModal");
+    }
+
+    function setShareTarget(target) {
+      if (target === "cart" && state.cart.length === 0) {
+        showToast("Pehle cart mein item add karein");
+        return;
+      }
+      if (target === "product" && !shareCtx.productId) return;
+      shareCtx.target = target;
+      refreshShareModalUi();
+    }
+
+    function saveCustomShareUrl() {
+      const raw = document.getElementById("customShareUrlInput").value.trim();
+      if (!raw) {
+        resetCustomShareUrl();
+        return;
+      }
+      const normalized = normalizeHttpUrl(raw);
+      if (!normalized) {
+        showToast("Sahi http:// ya https:// website link daalein");
+        return;
+      }
+      state.customShareUrl = normalized;
+      safeSet("ae_public_url_v1", normalized);
+      document.getElementById("customShareUrlInput").value = normalized;
+      refreshShareModalUi();
+      showToast("Public link save ho gaya!");
+    }
+
+    function resetCustomShareUrl() {
+      state.customShareUrl = "";
+      safeSet("ae_public_url_v1", "");
+      document.getElementById("customShareUrlInput").value = normalizeHttpUrl(STORE_CONFIG.publicUrl) || "";
+      refreshShareModalUi();
+      showToast("Saved custom link reset ho gaya");
+    }
+
+    function refreshShareModalUi() {
+      const productTab = document.getElementById("stabProduct");
+      if (shareCtx.productId) {
+        const p = PRODUCTS.find(x => x.id === shareCtx.productId);
+        productTab.style.display = "inline-block";
+        productTab.textContent = p ? p.name : "This Product";
+      } else {
+        productTab.style.display = "none";
+      }
+
+      const cartTab = document.getElementById("stabCart");
+      const cartCount = state.cart.reduce((s, i) => s + i.qty, 0);
+      cartTab.disabled = cartCount === 0;
+      cartTab.textContent = cartCount > 0 ? `My Cart (${cartCount})` : "My Cart (Empty)";
+
+      document.getElementById("stabHome").classList.toggle("active", shareCtx.target === "home");
+      document.getElementById("stabAbout").classList.toggle("active", shareCtx.target === "about");
+      productTab.classList.toggle("active", shareCtx.target === "product");
+      cartTab.classList.toggle("active", shareCtx.target === "cart");
+
+      const { url, info } = buildSharePayload();
+      document.getElementById("finalShareUrlBox").value = url;
+
+      const statusBox = document.getElementById("shareStatusBox");
+      statusBox.className = "share-status";
+      if (info.kind === "public") {
+        statusBox.classList.add("public");
+        statusBox.innerHTML = "<strong>✓ Ready for Any Device:</strong> Yeh public online link hai — WhatsApp, SMS ya QR scan se kisi bhi phone/laptop par khulega.";
+      } else if (info.kind === "lan") {
+        statusBox.classList.add("lan");
+        statusBox.innerHTML = "<strong>📶 Same Wi-Fi / Hotspot Only:</strong> Yeh local network link hai. Sirf usi Wi-Fi se jude doosre phone par khulega. Har jagah kholne ke liye online host karke <code>https://</code> link save karein.";
+      } else if (info.kind === "localhost") {
+        statusBox.classList.add("warn");
+        statusBox.innerHTML = "<strong>⚠ Localhost Link Detected:</strong> <code>localhost</code> link doosre phone par nahi khulega. Neeche hosted <code>https://</code> link save karein, ya <strong>Send HTML File</strong> dabayein.";
+      } else {
+        statusBox.classList.add("warn");
+        statusBox.innerHTML = "<strong>⚠ Local File Detected:</strong> Yeh page abhi phone/device ke andar local file se khula hai — iska link doosre device par nahi khulega. Neeche apna live <code>https://</code> link daalein ya <strong>Send HTML File</strong> use karein.";
+      }
+
+      const openBtn = document.getElementById("openShareUrlBtn");
+      if (info.validHttp) {
+        openBtn.href = url;
+        openBtn.style.opacity = "1";
+        openBtn.style.pointerEvents = "auto";
+      } else {
+        openBtn.removeAttribute("href");
+        openBtn.style.opacity = "0.45";
+        openBtn.style.pointerEvents = "none";
+      }
+
+      const qrWrap = document.getElementById("shareQrWrap");
+      const qrImg = document.getElementById("shareQrImg");
+      const qrHint = document.getElementById("shareQrHint");
+
+      if (info.kind === "public" || info.kind === "lan") {
+        qrWrap.style.display = "flex";
+        qrImg.style.display = "block";
+        qrHint.textContent = info.kind === "lan"
+          ? "Same Wi-Fi/Hotspot par doosre phone ke camera se scan karein."
+          : "Scan this QR code with another phone's camera to open instantly.";
+        qrImg.onerror = () => {
+          qrImg.style.display = "none";
+          qrHint.textContent = "QR preview requires internet — use Copy Link or Send HTML File.";
+        };
+        qrImg.src = "https://api.qrserver.com/v1/create-qr-code/?size=220x220&margin=6&data=" + encodeURIComponent(url);
+      } else {
+        qrWrap.style.display = "none";
+        qrImg.removeAttribute("src");
+      }
+    }
+
+    function copyShareModalLink() {
+      const { url, info } = buildSharePayload();
+      if (!info.validHttp || info.kind === "localhost") {
+        copyText(url, "Copied (Note: local link doosre device par nahi khulega — pehle online host karein).");
+      } else {
+        copyText(url, "Shareable link copy ho gaya! Doosre device par bhejein.");
+      }
+    }
+
+    function shareLinkOnWhatsApp() {
+      const { url, text, info } = buildSharePayload();
+      if (!info.validHttp || info.kind === "localhost") {
+        showToast("Local link WhatsApp par doosre phone mein nahi khulega — pehle online link save karein ya Send HTML File dabayein.");
+        document.getElementById("customShareUrlInput").focus();
+        return;
+      }
+      const message = `${text}\n${url}`;
+      window.open(`https://wa.me/?text=${encodeURIComponent(message)}`, "_blank", "noopener,noreferrer");
+    }
+
+    function shareLinkNative() {
+      const { url, text, info } = buildSharePayload();
+      if (!info.validHttp || info.kind === "localhost") {
+        showToast("Pehle online https:// link save karein ya Send HTML File use karein.");
+        document.getElementById("customShareUrlInput").focus();
+        return;
+      }
+      if (navigator.share) {
+        navigator.share({ title: STORE_CONFIG.name, text, url })
+          .catch(() => copyText(url, "Shareable link copy ho gaya!"));
+      } else {
+        copyText(`${text}\n${url}`, "Share message & link copy ho gaya!");
+      }
+    }
+
+    function shareWebsite() {
+      openShareModal(state.view === "about" ? "about" : "home");
+    }
+
+    function downloadHtmlCopy() {
+      try {
+        const clone = document.documentElement.cloneNode(true);
+        clone.querySelectorAll(".open").forEach(el => el.classList.remove("open"));
+        clone.querySelectorAll(".show").forEach(el => el.classList.remove("show"));
+        ["productGrid", "cartDrawerBody", "orderModalBody", "accountModalBody", "pmBody", "sliderDots", "suggestionsDesktop", "suggestionsMobile", "gpsResult"].forEach(id => {
+          const el = clone.querySelector("#" + id);
+          if (el) el.innerHTML = "";
+        });
+        const footer = clone.querySelector("#cartDrawerFooter");
+        if (footer) footer.style.display = "none";
+        const qrImg = clone.querySelector("#shareQrImg");
+        if (qrImg) qrImg.removeAttribute("src");
+
+        const html = "<!DOCTYPE html>\n" + clone.outerHTML;
+        const blob = new Blob([html], { type: "text/html;charset=utf-8" });
+        const blobUrl = URL.createObjectURL(blob);
+        const link = document.createElement("a");
+        link.href = blobUrl;
+        link.download = "aarav-enterprises.html";
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+        setTimeout(() => URL.revokeObjectURL(blobUrl), 1500);
+        showToast("HTML file download ho gayi! WhatsApp/Quick Share se doosre device par bhejein.");
+      } catch (e) {
+        showToast("Download nahi ho paya — editor se index.html directly share karein.");
+      }
+    }
+
+    function checkGpsDistance() {
+      const box = document.getElementById("gpsResult");
+      box.style.display = "block";
+      box.classList.remove("error");
+      box.textContent = "Aapki location check ki ja rahi hai...";
+
+      if (!navigator.geolocation) {
+        box.classList.add("error");
+        box.textContent = "Aapka browser GPS location support nahi karta.";
+        return;
+      }
+
+      navigator.geolocation.getCurrentPosition(pos => {
+        const d = haversineKm(pos.coords.latitude, pos.coords.longitude, STORE_CONFIG.lat, STORE_CONFIG.lng);
+        box.innerHTML = `<strong>Aarav Enterprises</strong> aapki location se lagbhag <strong>${d.toFixed(1)} km</strong> door hai (seedhi GPS rekha • अनुमानित दूरी)।`;
+      }, () => {
+        box.classList.add("error");
+        box.textContent = "Location permission denied. Google Maps button se seedha rasta dekhein.";
+      }, { timeout: 9000 });
+    }
+
+    function haversineKm(lat1, lon1, lat2, lon2) {
+      const R = 6371;
+      const toRad = x => x * Math.PI / 180;
+      const dLat = toRad(lat2 - lat1);
+      const dLon = toRad(lon2 - lon1);
+      const a = Math.sin(dLat / 2) ** 2 + Math.cos(toRad(lat1)) * Math.cos(toRad(lat2)) * Math.sin(dLon / 2) ** 2;
+      return R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+    }
+
+    function copyShopAddress() {
+      copyText(`${STORE_CONFIG.name}\n${STORE_CONFIG.address}`, "Shop address copy ho gaya!");
+    }
+
+    function copyText(text, successMsg) {
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(() => showToast(successMsg)).catch(() => fallbackCopy(text, successMsg));
+      } else {
+        fallbackCopy(text, successMsg);
+      }
+    }
+
+    function fallbackCopy(text, successMsg) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        showToast(successMsg);
+      } catch (e) {
+        showToast("Copy nahi ho paya — manually select karein");
+      }
+      document.body.removeChild(ta);
+    }
+
+    /* =====================================================================
+       11. SLIDER, COUNTDOWN, OVERLAYS & TOAST
+       ===================================================================== */
+    const TOTAL_SLIDES = 3;
+    let slideTimer = null;
+
+    function buildDots() {
+      document.getElementById("sliderDots").innerHTML = Array.from({ length: TOTAL_SLIDES }, (_, i) =>
+        `<button class="dot ${i === 0 ? "active" : ""}" onclick="goSlide(${i})" aria-label="Slide ${i + 1}"></button>`
+      ).join("");
+    }
+
+    function goSlide(index) {
+      state.slideIndex = (index + TOTAL_SLIDES) % TOTAL_SLIDES;
+      document.getElementById("slidesTrack").style.transform = `translateX(-${state.slideIndex * 100}%)`;
+      document.querySelectorAll("#sliderDots .dot").forEach((d, i) => d.classList.toggle("active", i === state.slideIndex));
+    }
+
+    function moveSlide(step) { goSlide(state.slideIndex + step); }
+
+    function initSliderSwipe() {
+      const el = document.getElementById("heroSlider");
+      let startX = 0;
+      el.addEventListener("touchstart", e => { startX = e.touches[0].clientX; }, { passive: true });
+      el.addEventListener("touchend", e => {
+        const dx = e.changedTouches[0].clientX - startX;
+        if (Math.abs(dx) > 40) moveSlide(dx < 0 ? 1 : -1);
+      }, { passive: true });
+      el.addEventListener("mouseenter", () => clearInterval(slideTimer));
+      el.addEventListener("mouseleave", startAutoSlide);
+    }
+
+    function startAutoSlide() {
+      clearInterval(slideTimer);
+      slideTimer = setInterval(() => moveSlide(1), 4500);
+    }
+
+    function startCountdown() {
+      function tick() {
+        const now = new Date();
+        const end = new Date(now);
+        end.setHours(23, 59, 59, 999);
+        const diff = Math.max(0, Math.floor((end - now) / 1000));
+        const h = String(Math.floor(diff / 3600)).padStart(2, "0");
+        const m = String(Math.floor((diff % 3600) / 60)).padStart(2, "0");
+        const s = String(diff % 60).padStart(2, "0");
+        document.getElementById("countdownText").textContent = `${h}:${m}:${s}`;
+      }
+      tick();
+      setInterval(tick, 1000);
+    }
+
+    function openModal(id) {
+      closeAllOverlays(false);
+      document.getElementById("overlay").classList.add("open");
+      document.getElementById(id).classList.add("open");
+    }
+
+    function closeAllOverlays(hideOverlay = true) {
+      document.getElementById("cartDrawer").classList.remove("open");
+      document.querySelectorAll(".modal-wrap").forEach(m => m.classList.remove("open"));
+      if (hideOverlay) document.getElementById("overlay").classList.remove("open");
+    }
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove("show"), 2600);
+    }
+
+    /* =====================================================================
+       12. INIT APP
+       ===================================================================== */
+    function init() {
+      document.getElementById("mapsLinkBtn").href = MAPS_URL;
+      buildDots();
+      initSliderSwipe();
+      startAutoSlide();
+      startCountdown();
+      setupSearchInput("searchInputDesktop", "suggestionsDesktop");
+      setupSearchInput("searchInputMobile", "suggestionsMobile");
+      updateCartBadges();
+      updateLoginLabel();
+      renderProducts();
+      handleIncomingRoute();
+    }
+
+    init();
+  </script>
+</body>
+</html>
